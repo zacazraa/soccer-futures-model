@@ -1,0 +1,321 @@
+{
+  "season": 2026,
+  "timezone": "America/New_York",
+  "knobs": {
+    "n_seasons": {
+      "value": 200000,
+      "note": "fixed; same seed and inputs give identical output"
+    },
+    "seed": {
+      "value": 20260,
+      "note": "fixed seed"
+    },
+    "half_life_days": {
+      "value": 28,
+      "note": "Under the Kalman filter (since 2026-10-15) this sets only the injury/call-up absorption weights. SET 2026-10-12 from scripts/calib_half_life.py on 14 seasons of Pinnacle closes (2012-2026): pooled rmse predicting the next ten closes hl7 0.3512, hl14 0.3203, hl21 0.3137, hl28 0.3125, hl45 0.3142; 21-28 beat 14 in 13 of 15 seasons. Report outputs/calibration/half_life.md"
+    },
+    "xg_half_life_days": {
+      "value": 45,
+      "note": "SET 2026-10-12 from the scorecard's xG half-life grid (2024-2026 ASA xG): 45 days beats 21 for the 75/25 blend in all three seasons (outputs/calibration/scorecard.md). Not re-gridded at the 85/15 weight (2026-10-15)."
+    },
+    "xg_goal_mix": {
+      "value": 0.0,
+      "note": "INERT (kept for the backtests; the live run does nothing with it): tested 2026-10-19, loses the futures pools on the season backtest. Goal-difference source: the xG source's matches become (1-m) x xG + m x actual goals (sim.ratings.xg_with_goals) before the xG fit; with source_config market 0.75 / xg 0.25, m 0.4 = market 75 / xG 15 / goal difference 10. 0 = off."
+    },
+    "ridge_lambda": {
+      "value": 0.5,
+      "note": "ridge toward zero in the xG fit (live) and in the least-squares market fit (backtests and comparisons only), in weight units"
+    },
+    "posted_line_shrink": {
+      "value": 1.0,
+      "note": "SET 2026-10-15: every fixture with a fresh Pinnacle line (fetched within 3 days) is priced 100% off Pinnacle, the PDF's current-round rule. Evidence (other session, 902 games 2025-26, result log-loss): s 0.55 1.0320 vs s 1.0 1.0326 on true openers (tie, se 0.0013); the close alone 1.0190; live lines are fresher than openers. Previous: 0.55 (2026-10-12, rmse vs the close on openers). The forecast check (ratings vs the posted line) is unaffected: it compares g_model, not g_used."
+    },
+    "posted_line_lead_days": {
+      "value": 2,
+      "note": "SET 2026-12-07: a posted Pinnacle line is USED (prices its game at posted_line_shrink, enters the ratings as a posted measurement, sets a lined playoff game in the bracket) only when the game is at most this many calendar days (ET) after the run date; an earlier line is shown beside ours on the page and in the reports and nothing more. On file (decisions log 6b and the 2026-10-28 entry, 903 opener/close pairs 2025-26): the opener about 5 days out sits 0.257 goals from its close, the ratings alone 0.261, the line about 2 days out 0.175. null = every fresh line is used (the rule from 2026-10-15 to 2026-12-07)."
+    },
+    "home_edge_goals": {
+      "value": 0.44,
+      "note": "FROZEN 2026-10-12 from scripts/calib_home_total.py on Pinnacle's 2026 closes (OpticOdds clv, handicap-implied at the posted total): +0.440 over 367 matches; 2025 +0.449, 2024 +0.536, pooled 2012-2026 +0.51. Report outputs/calibration/home_total.md"
+    },
+    "avg_total_goals": {
+      "value": 3.2,
+      "note": "FROZEN 2026-10-12: Pinnacle's 2026 totals average 3.21 (T_fit over 367 closes; realised 3.26 goals per match this season; 2024 3.11, 2025 3.02 realised). Report outputs/calibration/home_total.md"
+    },
+    "shared_goals_mean": {
+      "value": 0.1,
+      "note": "FROZEN 2026-10-12 from scripts/calib_shared_goals.py: Pinnacle's closing handicap and total ladders (OpticOdds clv, 6049 prices over 367 fixtures) best reproduced at c 0.10 (rmse 0.0150; 0.05 0.0152, 0.15 0.0154); the posted-ladder capture (259 prices, one round) said 0.15; realised variance of margins over 6236 lined matches says 0.10. Report outputs/calibration/shared_goals.md"
+    },
+    "rating_sd": {
+      "value": 0.15,
+      "note": "RE-SET 0.10 -> 0.15 on 2026-10-28. Evidence: the rest-of-season backtest with every season cut at Decision Day (scripts/replay.py league_only; backtest/league9_sd.csv, live recipe, current round off its line, 87 checkpoints, 4000 seasons): at 0.10 21.0% of real points totals in the 20% tails, points log-pmf -3.0735, playoffs 0.3726; at 0.15 tails 19.9%, log-pmf -3.0690 (better in 12 of 15 seasons), playoffs 0.3719 (10 of 15); at 0.20 tails 18.8% (too wide), log-pmf -3.0723 (9 of 15). Previous note: RE-SET 2026-10-15 (evening) 0.20 -> 0.10. Evidence at the least-squares ratings: raw conference log-loss 0.1412 (13 of 15 seasons better than 0.20/0.01 raw), playoffs 0.2981 (12), points log-pmf -3.1519 (9), tails 0.214. Previous note: RE-SET 2026-10-15 from the rest-of-season backtest (scripts/backtest_season.py, 15 seasons x 6 checkpoints, live blend ratings): the pair (0.20, drift 0.01) keeps the points log-pmf of the frozen (0.30, 0) (-3.1535 vs -3.1532) with honest tails (20.3% of real points totals in the sim's 20% tails vs 18.6%, too wide) and beats it on playoff qualification log-loss in 13 of 15 seasons and conference winner in 11. Previous: FROZEN 2026-10-12 at 0.30 from the points backtest with 2025 double-counted."
+    },
+    "drift_k_sim": {
+      "value": 0.01,
+      "note": "RE-SET 2026-10-15: 0.01 goals of rating shift per goal of surprise, paired with rating_sd 0.20 on the backtest ridge. Surprise is taken against the same expected margin the dice used (posted-line shrink included) as of this date. Previous: 0.0 (2026-10-12)."
+    },
+    "drift_cap": {
+      "value": 0.1,
+      "note": "SET 2026-10-12 at the EPL value; never binds at drift_k_sim 0.01"
+    },
+    "goal_floor": {
+      "value": 0.15,
+      "note": "minimum team goal mean"
+    },
+    "expansion_closes_threshold": {
+      "value": 10,
+      "note": "closes before an expansion side leaves the mean-expansion prior"
+    },
+    "expansion_prior_rating": {
+      "value": -0.25,
+      "note": "Prior mean for a club with fewer than expansion_closes_threshold closes, and the Kalman filter's prior for a new club. No fitting script exists; measured -0.32 at matchweek 4 and -0.21 at matchweek 9 over past expansion first seasons. No 2026 expansion club, so it does not move today's prices."
+    },
+    "team_totals_enabled": {
+      "value": true,
+      "note": "SET 2026-10-15: per-team total tendencies (sim.ratings.totals_fit, build prompt section 6): an unlined fixture's total is the league base plus both clubs' offsets instead of avg_total_goals (fixtures with a posted total keep it). Walk-forward on 670 Pinnacle totals 2025-2026 (scripts/calib_team_totals.py): rmse 0.216 goals of total at hl 30 / ridge 0.25 vs 0.332 for the constant."
+    },
+    "injury_tiers": {
+      "value": {
+        "star": 0.2,
+        "key": 0.1,
+        "starter": 0.05,
+        "squad": 0.02
+      },
+      "note": "goals per match; a doubt counts half"
+    },
+    "injury_layer_enabled": {
+      "value": false,
+      "note": "SET OFF again 2026-10-15 night after the measurement: with the current round's lines in the ratings the layer double-counts absences (gap to the 10 posted lines 0.125 off vs 0.150 on). Tiers and dates stay in injuries.csv for the record and for run_sim's off-vs-on measurement every run. SET ON 2026-10-15 night: tiers set the same night for Müller (star), Lozano, Harrison, Lod, Steffen, Luna (key), Allende, Silvetti, Bright, Robinson, Blackmon and Pasalic (starter; the last two one-match suspensions); everything else squad. Previous note: on only if the gap to Pinnacle falls on lined fixtures (section 9)"
+    },
+    "callup_layer_enabled": {
+      "value": false,
+      "note": "INERT (kept for the backtests; the live run does nothing with it): no regular-season fixture falls in a FIFA window after Oct 6. on only if measured to help"
+    },
+    "clv_attack_threshold": {
+      "value": 0.15,
+      "note": "goals of disagreement with the opener that count as an attack"
+    },
+    "shade": {
+      "value": {
+        "east": 1.0,
+        "west": 1.0
+      },
+      "note": "INERT (kept for the backtests; the live run does nothing with it): off since 2026-10-15 night. SET OFF (b 1.0 everywhere) 2026-10-15: the conference shade is replaced by the lower rating draw and the dead-team dock. Previous note: SET 2026-10-12 from scripts/calib_shade.py (leave-one-season-out, 15 seasons x 7 checkpoints): conference winner b 1.5 wins held out (0.1205 vs 0.1213 raw); shield, playoffs, top-4, spoon, bottom stay raw (shade lost held out). Scenario teams exempt. Report outputs/calibration/shade.md"
+    },
+    "club_home_edge_enabled": {
+      "value": true,
+      "note": "ON 2026-10-12 after scripts/calib_club_home.py: deltas per club from 14 seasons of home residuals, shrunk with k=50 pseudo-games, beat no-club-edge held out in all five test seasons 2022-2026 (pooled next-ten rmse 0.2606 vs 0.2622). Deltas in data/ratings/home_edges.csv, centred at zero on top of home_edge_goals; re-fit at season end. Report outputs/calibration/club_home.md"
+    },
+    "tiebreak_h2h": {
+      "value": true,
+      "note": "SET ON 2026-10-15: head-to-head step of the official 2026 chain (section 3). Decides a seed in 0.1-0.2% of seasons; every market within 0.1. Previous note: PROPOSED 2026-10-15: head-to-head step (points then gd in the matches between the tied clubs, intraconference only, re-run among the rest after the top club is settled) between goals-for and disciplinary points, per the 2026 MLS Competition Guidelines. Off by default."
+    },
+    "disc_points_enabled": {
+      "value": true,
+      "note": "SET ON 2026-10-15: fewest disciplinary points as the step after head-to-head, 2026 totals from scripts/disc_points.py (as of 2026-10-15: no task refreshes them). Previous note: PROPOSED 2026-10-15: fewest disciplinary points from data/discipline/disc_points_<season>.csv (scripts/disc_points.py: foul 1, staff warning 2, yellow 3, second yellow 7 total, straight red 7, from the OpticOdds team stats). Off (all zero) by default."
+    },
+    "dc_rho": {
+      "value": -0.05,
+      "note": "CORRECTED 2026-11-23: the 25.2% below was never true; at live knobs the engine gives 23.7% draws at the close's own lines (devigged close 24.85%, real 25.1%; outputs/calibration/match_checks.md rerun with a fresh cache, scripts/studies/draws/). Original note: SET 2026-10-15: Dixon-Coles low-score correction; draw rate 23.9% -> 25.2% (real 25.1%); season backtest a wash. Previous note: PROPOSED 2026-10-15: Dixon-Coles correction on the 0-0, 1-0, 0-1 and 1-1 cells (rho < 0 adds draws). Fitted on 6251 lined matches 2012-2026 played at their seasons' true totals: likelihood best at -0.05, the devigged closes' draw rate matched at -0.04; the base engine gives 23.9% draws vs 25.1% real. Off (0) by default. Also applied in the fit targets (gd_fit cache keyed on rho)."
+    },
+    "dead_dock_goals": {
+      "value": 0.5,
+      "note": "SET 2026-10-15: a club whose reachable points fall below the last playoff place in a simulated season plays 0.5 goals below its rating for the rest of that season (measured -0.36 vs the ratings, 11g); clubs under dead_dock_min_odds playoff odds in the pre-pass are exempt. Previous note: PROPOSED 2026-10-15: goals taken off a club's rating for the rest of a simulated season from the match-day it is mathematically out of the playoffs (max reachable points below the last playoff place); clubs already out at the run date are not docked (priced). Measured 2012-2025 (scripts/dead_teams.py): eliminated clubs -0.36 goals per match vs the ratings (se 0.10), -0.15 vs the close. Off (0) by default."
+    },
+    "dead_dock_min_odds": {
+      "value": 0.02,
+      "note": "SET 2026-10-15 night with dead_dock_goals 0.5: clubs whose playoff odds entering the run (20k-season pre-pass without the dock) are below this are never docked; the market has priced them."
+    },
+    "ridge_fade_mw": {
+      "value": 0,
+      "note": "INERT (kept for the backtests; the live run does nothing with it): least-squares path only, which the live build no longer runs. OFF (0): rejected 2026-10-15; least-squares path only. Ridge phases out with the season's data, full at matchweek 0 and zero from this matchweek (0 = constant ridge)."
+    },
+    "posted_in_fit": {
+      "value": true,
+      "note": "SET 2026-10-15: the current round's fresh Pinnacle lines enter the ratings as measurements (sd kalman_s_posted). Close-tracking a week out: filter alone 0.2676, with the posted lines 0.2537 (15 of 15 seasons); the PDF's 'every posted spread is one equation'. Previously OFF (section 11i: on the least-squares fit it was also a consistent gain)."
+    },
+    "rating_method": {
+      "value": "kalman",
+      "note": "SET 2026-10-15 to kalman. Kalman filter on the closes (sim/kalman.py), one random-walk strength per club, every close a noisy difference measurement, the current round's posted lines applied to the state (posted_in_fit). Close-tracking a week out (scripts/close_track.py, 15 seasons): 0.2437 vs 0.2677 for the half-life fit, better in 15 of 15 seasons; slope vs the close 1.04 vs 1.20. 'wls' = the previous half-life least-squares fit (half_life_days, ridge_lambda), kept for comparison."
+    },
+    "kalman_q_day": {
+      "value": 0.03,
+      "note": "SET 2026-10-15: process sd per calendar day (goals) of a club's strength within a season. Close-tracking grid (scripts/close_track.py, 15 seasons, 6251 closes scored a week out; outputs/calibration/close_track/kf_grid1-2.csv): the surface is flat along q/s = 0.12 (0.03/0.25, 0.04/0.35, 0.06/0.5 all 0.2674-0.2677 rmse); 0.006/0.35 is 0.294, 0.01/0.18 0.273. Only used when rating_method = kalman."
+    },
+    "kalman_s": {
+      "value": 0.25,
+      "note": "SET 2026-10-15: measurement sd (goals) of one Pinnacle close about the latent strength difference; see kalman_q_day (the ratio is what the grid pins down)."
+    },
+    "kalman_p0": {
+      "value": 0.4,
+      "note": "2026-10-15 prior sd of a club's strength in its first season (expansion prior mean is expansion_prior_rating)."
+    },
+    "kalman_q_off": {
+      "value": 0.1,
+      "note": "SET 2026-10-15: extra sd added across an off-season (any league-wide gap of 45 days or more); 0.05-0.15 tie within 0.0002, 0.3 costs 0.001."
+    },
+    "kalman_openers": {
+      "value": false,
+      "note": "INERT (kept for the backtests; the live run does nothing with it): tested 2026-10-15, no gain (0.2673 v 0.2676, 2 of 15 seasons). 2026-10-15: feed Pinnacle's openers (OpticOdds, 2025-2026 only) as earlier, noisier measurements (sd kalman_s_open)."
+    },
+    "kalman_s_open": {
+      "value": 0.3,
+      "note": "INERT (kept for the backtests; the live run does nothing with it): only read when kalman_openers is on. 2026-10-15: measurement sd of an opener when kalman_openers is on."
+    },
+    "kalman_s_posted": {
+      "value": 0.4,
+      "note": "SET 0.22 -> 0.40 on 2026-10-28 (review proposal 10). Measured: Pinnacle's opener (5 days out) sits 0.257 goals from its close (903 pairs 2025-26), the line the morning run holds (2.2 days out on average) 0.175 (198 capture rows, Oct 2026). Yardstick with the 2025-26 openers as the posted lines (scripts/close_track.py, posted_src openers, sposted1/2.csv), close on the morning of the match: s_posted 0.22 0.2362, 0.30 0.2326, 0.35 0.2316, 0.40 0.2311, 0.50 0.2309, 0.60 0.2311, 0.80 0.2316, no posted line 0.2335; a week out the same order (0.2574 -> 0.2547). The optimum for a 5-day-old line is 0.45-0.6; for the fresher live line the same inflation of its 0.175 noise gives about 0.40, inside the flat part of the surface (0.35-0.8 within 0.0005). Previous note: 2026-10-15: measurement sd of a posted (current-round) Pinnacle line when posted_in_fit is on under the Kalman method."
+    },
+    "kalman_xg_sd": {
+      "value": 0.0,
+      "note": "INERT (kept for the backtests; the live run does nothing with it): tested 2026-10-15, ties the 15% blend with more plumbing. 2026-10-15: when > 0, each match's xG difference (ASA) enters the filter as a measurement with this sd (goals); 0 = xG blended the old way (source weights)."
+    },
+    "team_totals_half_life": {
+      "value": 30,
+      "note": "2026-10-15: half-life (days) of the totals fit; grid 30 < 60 < 90 < 180 < 365 on the walk-forward rmse (0.216, 0.235, 0.248, 0.269, 0.284)."
+    },
+    "team_totals_ridge": {
+      "value": 0.25,
+      "note": "2026-10-15: ridge on the per-club offsets (0.25 and 0.5 tie at 0.216; 1.0 0.220; 2.0 0.230)."
+    },
+    "kalman_off_shrink": {
+      "value": 0.75,
+      "note": "SET 2026-10-15: across an off-season every club's strength reverts toward the league mean by this factor (the market discounts last season's spread). Close-tracking a week out with posted lines and xG: 1.0 0.2458, 0.9 0.2445, 0.75 0.2437 (14/15 seasons), 0.6 0.2444; early-season slope 0.93 -> 1.02. outputs/calibration/close_track/kf_var3.csv"
+    },
+    "factors_enabled": {
+      "value": true,
+      "note": "SET ON 2026-10-19 at factor_abs -0.48. Full-health ratings. When on, every Pinnacle close enters the Kalman filter net of its match-day factors (absences x factor_abs, rest difference x factor_rest, short-week flag x factor_short, eliminated flag x factor_elim; sim/factors.py, data/public/asa_gplus/absences.csv) and the posted lines likewise (absences from data/ratings/absence_values.csv), so the state is full-health strength; every remaining fixture gets its own factors added back (absences from the live list, rest from the schedule, eliminated status as of the run date for clubs already out; the dock handles in-sim eliminations as before)."
+    },
+    "factor_abs": {
+      "value": -0.4,
+      "note": "RE-READ 2026-10-27: -0.3991 (se 0.025) on the absence dataset rebuilt at the live list's regular threshold (share-min 0.3, ramp 0.3 -> 0.6; scripts/absence_price.py, 5602 closes, outputs/calibration/absence_price_sharemin03.md); rest +0.0051, short -0.032, eliminated -0.196 unchanged within their se. Previous: -0.48 (se 0.028) on the dataset built at a hard 0.5 threshold while the live list ramped from 0.3, so a player at 0.45-0.55 of his club's minutes was worth nothing in the netting and 0.4-0.7 of his value in the add-back. Original note: goals of closing margin per goal of home-minus-away missing value (scripts/absence_price.py, 5602 closes 2013-2026: -0.48, se 0.028; walk-forward -0.48 since 2019; field -0.56, keepers -0.29). Negative: an absent home regular lowers the close."
+    },
+    "factor_rest": {
+      "value": 0.005,
+      "note": "goals per day of rest difference (home minus away, capped at 10): +0.005 (se 0.002) MLS-only 2013-2026; +0.018 with the cups counted (2025-2026 only, section 13)."
+    },
+    "factor_short": {
+      "value": -0.031,
+      "note": "goals per short-week flag difference (3 days or fewer of rest): -0.031 (se 0.011)."
+    },
+    "factor_elim": {
+      "value": -0.19,
+      "note": "goals per eliminated-flag difference: -0.19 (se 0.016); the 11g number (the close sits 0.2 below the ratings for an eliminated club). Added back only for clubs already eliminated at the run date (dock-exempt by the pre-pass); in-sim eliminations keep the dock."
+    },
+    "series_carry": {
+      "value": 0.8,
+      "note": "SET 2026-11-11. Round One: a later game of a series with no line of its own is priced at the ratings' price plus this share of the newest lined meeting's gap to the ratings without the lines (mirrored when the other club hosts). scripts/series_carry.py: 0.83 (se 0.09) on 36 games 2023-2025, 0.80 on 78. 0 = off."
+    },
+    "series_carry_played": {
+      "value": 0.6,
+      "note": "SET 2026-11-11. The same carry when the newest lined meeting has been played and its close is already in the ratings: this share of (close - today's ratings price). 0.8 less what the filter absorbs from a close (about 0.45 of the gap): (0.8-0.45)/(1-0.45). Not measured separately."
+    },
+    "kalman_nudge_k": {
+      "value": 0.01,
+      "note": "SET 2026-11-23: results nudge, after each LEAGUE close the two clubs' filter states move by k x clip(actual margin - the close's expected margin, -3, +3) (scripts/close_track.kalman_states; league results only, as tested; playoff results never nudge). Evidence: scripts/studies/nudge (registered; week-out tracking 0.2415 -> 0.2371, 15/15 seasons, 0.02 and 0.04 also tried) and scripts/studies/season (season backtest non-inferior). Off switch: 0. Forward re-read 2027-04-01 (docs/registered_reads.md)."
+    },
+    "still_out_curve": {
+      "value": [
+        1.0,
+        0.84,
+        0.63
+      ],
+      "note": "SET 2026-11-23: an undated, non-long-term \"out\" on the live list counts this share of its cost in the club's 1st / 2nd / 3rd-and-later game after the run date (the next game stays 1.0: players still listed at the last snapshot before kickoff sat 203/203, and the current round's posted lines are netted with the same values) (sim/factors.LiveFactors.mv), instead of 1.0 for every remaining game. Evidence: scripts/studies/injury (registered; undated-out episodes followed from first listing sat 131/139, 91/108, 116/183). Regular-season futures only: the bracket's own rule (playoff_mv: undated short rows count 0) is unchanged and is a separate proposal. Long-term rows (ACL, season-ending, 28+ days) stay at 1.0. Off switch: []. Re-read 2027-04-01."
+    },
+    "abs_value_floor": {
+      "value": true,
+      "note": "ON 2026-11-26. Absence cost model (sim.factors.cost_value; scripts/studies/market_base/absfit.py): when on, a regular valued below replacement costs nothing of his own instead of crediting his club. Pinnacle moves 0.032 goals AGAINST a club per absent regular we value below replacement (se 0.002, 5,409 closes)."
+    },
+    "abs_regular_base": {
+      "value": 0.1,
+      "note": "ON at 0.10 2026-11-26. Value units per 96 added to every absent regular's value (x factor_abs = goals of line): 0.10 = 0.04 goals a regular, the fit. With the floor on and 0.10: match morning with lineups known the unexplained part of the close goes 0.2260 -> 0.2133 (2014-19 0.208 -> 0.194, 2020-26 0.237 -> 0.226, playoffs 0.182 -> 0.176); a week out with lineups known 0.2355 -> 0.2223, with the trailing-ten forecast 0.2428 -> 0.2446 (worse: the gain needs the injury list to know who is out)."
+    },
+    "abs_tags_enabled": {
+      "value": true,
+      "note": "SET 2026-11-30: when netting closes, an absent regular who started and went off before 60 minutes is not an absence, and one who has lost his place (in the squad, not starting this game nor the previous one) costs his value without the flat abs_regular_base. Tags in data/ratings/absence_tags.csv (scripts/absence_tags.py, in weekly.py). Fit on 2016-26: unexplained part of the close 0.2165 -> 0.2128, better in every window incl. playoffs (0.1844 -> 0.1822) and out of sample. false = every absent regular charged alike."
+    },
+    "playoff_total_shift": {
+      "value": -0.12,
+      "note": "SET 2026-11-30: goals added to the team-total method's match total in unlined playoff games (sim/playoffs.pair_totals; the page's pt base too). Pinnacle's playoff totals sit 0.12 below the method (se 0.026; -0.12 in 2025 and 2026; 48 playoff games with a total line); late league closes run 0.09-0.13 below it as well. A lined playoff game keeps Pinnacle's own total. 0 = off."
+    }
+  },
+  "frozen": {
+    "knobs": [
+      "rating_sd",
+      "drift_k_sim",
+      "drift_cap",
+      "shared_goals_mean",
+      "home_edge_goals",
+      "avg_total_goals"
+    ],
+    "status": "FROZEN 2026-10-12 from the calibration programme; rating_sd and drift_k_sim RE-SET 2026-10-15 from the rest-of-season backtest. A re-set needs, the evidence in the note, and a date.",
+    "frozen_on": "2026-10-12",
+    "reset_on": "2026-10-15"
+  },
+  "mls": {
+    "clubs": 30,
+    "matches_per_club": 34,
+    "league_matches": 510,
+    "playoff_teams_per_conference": 9,
+    "direct_seeds": 7,
+    "wild_card_seeds": [
+      8,
+      9
+    ],
+    "round_one": "best_of_three",
+    "season_start": "2026-02-21",
+    "world_cup_pause": [
+      "2026-05-25",
+      "2026-07-15"
+    ],
+    "decision_day": "2026-11-07",
+    "playoffs": {
+      "wild_card": "2026-11-19",
+      "round_one": [
+        "2026-11-20",
+        "2026-12-02"
+      ],
+      "conf_semis": [
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "conf_finals": [
+        "2026-12-11",
+        "2026-12-12"
+      ],
+      "mls_cup": "2026-12-18"
+    },
+    "fifa_windows": [
+      [
+        "2026-03-23",
+        "2026-03-31"
+      ],
+      [
+        "2026-09-21",
+        "2026-10-06"
+      ],
+      [
+        "2026-11-09",
+        "2026-11-17"
+      ]
+    ],
+    "leagues_cup": [
+      "2026-08-04",
+      "2026-09-06"
+    ],
+    "_note": "documentation of the 2026 rules and the dates the pipeline reads: decision_day (weekly.py, add_result.py), wild_card and the round ranges (run_sim.playoff_inputs / playoff_round, fetch_psr.py, fetch_schedule.py --playoffs, mls_cup as the fetch end); the chain itself is sim/standings.py and the bracket sim/playoffs.py",
+    "tiebreakers": [
+      "points",
+      "wins",
+      "gd",
+      "gf",
+      "head_to_head_intraconference",
+      "disc_points_fewest",
+      "away_gd",
+      "away_gf",
+      "home_gd",
+      "home_gf",
+      "coin_toss"
+    ]
+  }
+}

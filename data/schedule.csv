@@ -1,0 +1,538 @@
+date,kickoff_utc,round,home,away,competition,status,espn_id
+2026-02-21,2026-02-21T19:30:00Z,,St. Louis City,Charlotte FC,MLS,final,761439
+2026-02-21,2026-02-21T21:45:00Z,,FC Cincinnati,Atlanta United,MLS,final,761440
+2026-02-21,2026-02-22T00:30:00Z,,D.C. United,Philadelphia Union,MLS,final,761441
+2026-02-21,2026-02-22T00:30:00Z,,Orlando City,New York Red Bulls,MLS,final,761442
+2026-02-21,2026-02-22T00:30:00Z,,Vancouver Whitecaps,Real Salt Lake,MLS,final,761443
+2026-02-21,2026-02-22T01:30:00Z,,Austin FC,Minnesota United,MLS,final,761446
+2026-02-21,2026-02-22T01:30:00Z,,FC Dallas,Toronto FC,MLS,final,761447
+2026-02-21,2026-02-22T01:30:00Z,,Houston Dynamo,Chicago Fire,MLS,final,761445
+2026-02-21,2026-02-22T01:30:00Z,,Nashville SC,New England Revolution,MLS,final,761444
+2026-02-21,2026-02-22T02:30:00Z,,LAFC,Inter Miami,MLS,final,761448
+2026-02-21,2026-02-22T03:30:00Z,,Portland Timbers,Columbus Crew,MLS,final,761451
+2026-02-21,2026-02-22T03:30:00Z,,San Diego FC,CF Montréal,MLS,final,761449
+2026-02-21,2026-02-22T03:30:00Z,,San Jose Earthquakes,Sporting Kansas City,MLS,final,761450
+2026-02-22,2026-02-23T00:00:00Z,,LA Galaxy,New York City FC,MLS,final,761452
+2026-02-22,2026-02-23T02:15:00Z,,Seattle Sounders,Colorado Rapids,MLS,final,761453
+2026-02-28,2026-02-28T19:30:00Z,,Chicago Fire,CF Montréal,MLS,final,761454
+2026-02-28,2026-02-28T19:30:00Z,,New York Red Bulls,New England Revolution,MLS,final,761455
+2026-02-28,2026-02-28T21:30:00Z,,Colorado Rapids,Portland Timbers,MLS,final,761456
+2026-02-28,2026-02-28T21:30:00Z,,Minnesota United,FC Cincinnati,MLS,final,761457
+2026-02-28,2026-03-01T00:30:00Z,,Real Salt Lake,Seattle Sounders,MLS,final,761459
+2026-02-28,2026-03-01T00:30:00Z,,San Jose Earthquakes,Atlanta United,MLS,final,761458
+2026-02-28,2026-03-01T01:30:00Z,,FC Dallas,Nashville SC,MLS,final,761462
+2026-02-28,2026-03-01T01:30:00Z,,Houston Dynamo,LAFC,MLS,final,761460
+2026-02-28,2026-03-01T01:30:00Z,,Sporting Kansas City,Columbus Crew,MLS,final,761461
+2026-02-28,2026-03-01T02:30:00Z,,Vancouver Whitecaps,Toronto FC,MLS,final,761463
+2026-02-28,2026-03-01T03:30:00Z,,LA Galaxy,Charlotte FC,MLS,final,761464
+2026-03-01,2026-03-01T19:30:00Z,,Austin FC,D.C. United,MLS,final,761465
+2026-03-01,2026-03-01T21:30:00Z,,Philadelphia Union,New York City FC,MLS,final,761466
+2026-03-01,2026-03-02T00:00:00Z,,Orlando City,Inter Miami,MLS,final,761467
+2026-03-01,2026-03-02T02:15:00Z,,San Diego FC,St. Louis City,MLS,final,761468
+2026-03-07,2026-03-07T19:30:00Z,,New York City FC,Orlando City,MLS,final,761470
+2026-03-07,2026-03-07T21:30:00Z,,D.C. United,Inter Miami,MLS,final,761471
+2026-03-07,2026-03-08T00:30:00Z,,Atlanta United,Real Salt Lake,MLS,final,761474
+2026-03-07,2026-03-08T00:30:00Z,,Charlotte FC,Austin FC,MLS,final,761475
+2026-03-07,2026-03-08T00:30:00Z,,Columbus Crew,Chicago Fire,MLS,final,761472
+2026-03-07,2026-03-08T00:30:00Z,,Philadelphia Union,San Jose Earthquakes,MLS,final,761473
+2026-03-07,2026-03-08T01:30:00Z,,Nashville SC,Minnesota United,MLS,final,761478
+2026-03-07,2026-03-08T01:30:00Z,,Sporting Kansas City,San Diego FC,MLS,final,761476
+2026-03-07,2026-03-08T01:30:00Z,,St. Louis City,Seattle Sounders,MLS,final,761477
+2026-03-07,2026-03-08T02:30:00Z,,Colorado Rapids,LA Galaxy,MLS,final,761479
+2026-03-07,2026-03-08T03:30:00Z,,LAFC,FC Dallas,MLS,final,761480
+2026-03-07,2026-03-08T03:30:00Z,,Portland Timbers,Vancouver Whitecaps,MLS,final,761481
+2026-03-08,2026-03-08T20:30:00Z,,New York Red Bulls,CF Montréal,MLS,final,761482
+2026-03-08,2026-03-08T23:00:00Z,,FC Cincinnati,Toronto FC,MLS,final,761483
+2026-03-14,2026-03-14T17:00:00Z,,Toronto FC,New York Red Bulls,MLS,final,761484
+2026-03-14,2026-03-14T19:15:00Z,,Atlanta United,Philadelphia Union,MLS,final,761485
+2026-03-14,2026-03-14T22:15:00Z,,Columbus Crew,Nashville SC,MLS,final,761486
+2026-03-14,2026-03-14T23:30:00Z,,Charlotte FC,Inter Miami,MLS,final,761489
+2026-03-14,2026-03-14T23:30:00Z,,New York City FC,Colorado Rapids,MLS,final,761487
+2026-03-14,2026-03-14T23:30:00Z,,Orlando City,CF Montréal,MLS,final,761488
+2026-03-14,2026-03-15T00:30:00Z,,Chicago Fire,D.C. United,MLS,final,761491
+2026-03-14,2026-03-15T00:30:00Z,,FC Dallas,San Diego FC,MLS,final,761490
+2026-03-14,2026-03-15T00:30:00Z,,Houston Dynamo,Portland Timbers,MLS,final,761492
+2026-03-14,2026-03-15T01:30:00Z,,LA Galaxy,Sporting Kansas City,MLS,final,761493
+2026-03-14,2026-03-15T01:30:00Z,,Real Salt Lake,Austin FC,MLS,final,761494
+2026-03-14,2026-03-15T02:30:00Z,,LAFC,St. Louis City,MLS,final,761495
+2026-03-15,2026-03-15T18:30:00Z,,New England Revolution,FC Cincinnati,MLS,final,761497
+2026-03-15,2026-03-15T20:30:00Z,,Vancouver Whitecaps,Minnesota United,MLS,final,761496
+2026-03-15,2026-03-15T23:00:00Z,,San Jose Earthquakes,Seattle Sounders,MLS,final,761498
+2026-03-21,2026-03-21T17:00:00Z,,Toronto FC,Columbus Crew,MLS,final,761499
+2026-03-21,2026-03-21T20:30:00Z,,Philadelphia Union,Chicago Fire,MLS,final,761500
+2026-03-21,2026-03-21T22:15:00Z,,Nashville SC,Orlando City,MLS,final,761501
+2026-03-21,2026-03-21T23:30:00Z,,Atlanta United,D.C. United,MLS,final,761502
+2026-03-21,2026-03-21T23:30:00Z,,Charlotte FC,New York Red Bulls,MLS,final,761503
+2026-03-21,2026-03-22T00:30:00Z,,FC Dallas,Houston Dynamo,MLS,final,761505
+2026-03-21,2026-03-22T00:30:00Z,,Sporting Kansas City,Colorado Rapids,MLS,final,761508
+2026-03-21,2026-03-22T00:30:00Z,,St. Louis City,New England Revolution,MLS,final,761507
+2026-03-21,2026-03-22T00:45:00Z,,Austin FC,LAFC,MLS,final,761506
+2026-03-21,2026-03-22T02:30:00Z,,Vancouver Whitecaps,San Jose Earthquakes,MLS,final,761509
+2026-03-22,2026-03-22T17:00:00Z,,FC Cincinnati,CF Montréal,MLS,final,761504
+2026-03-22,2026-03-22T17:00:00Z,,New York City FC,Inter Miami,MLS,final,761510
+2026-03-22,2026-03-22T18:30:00Z,,Minnesota United,Seattle Sounders,MLS,final,761511
+2026-03-22,2026-03-22T20:45:00Z,,Portland Timbers,LA Galaxy,MLS,final,761512
+2026-03-22,2026-03-22T23:00:00Z,,San Diego FC,Real Salt Lake,MLS,final,761513
+2026-04-04,2026-04-04T17:00:00Z,,Toronto FC,Colorado Rapids,MLS,final,761514
+2026-04-04,2026-04-04T20:30:00Z,,New England Revolution,CF Montréal,MLS,final,761516
+2026-04-04,2026-04-04T20:30:00Z,,Real Salt Lake,Sporting Kansas City,MLS,final,761515
+2026-04-04,2026-04-04T23:30:00Z,,Atlanta United,Columbus Crew,MLS,final,761521
+2026-04-04,2026-04-04T23:30:00Z,,Charlotte FC,Philadelphia Union,MLS,final,761520
+2026-04-04,2026-04-04T23:30:00Z,,D.C. United,FC Dallas,MLS,final,761518
+2026-04-04,2026-04-04T23:30:00Z,,Inter Miami,Austin FC,MLS,final,761522
+2026-04-04,2026-04-04T23:30:00Z,,New York City FC,St. Louis City,MLS,final,761519
+2026-04-04,2026-04-04T23:30:00Z,,New York Red Bulls,FC Cincinnati,MLS,final,761517
+2026-04-04,2026-04-05T00:30:00Z,,Chicago Fire,Nashville SC,MLS,final,761524
+2026-04-04,2026-04-05T00:30:00Z,,Houston Dynamo,Seattle Sounders,MLS,final,761523
+2026-04-04,2026-04-05T01:30:00Z,,LAFC,Orlando City,MLS,final,761525
+2026-04-04,2026-04-05T02:30:00Z,,LA Galaxy,Minnesota United,MLS,final,761527
+2026-04-04,2026-04-05T02:30:00Z,,San Jose Earthquakes,San Diego FC,MLS,final,761526
+2026-04-04,2026-04-05T02:30:00Z,,Vancouver Whitecaps,Portland Timbers,MLS,final,761528
+2026-04-11,2026-04-11T17:00:00Z,,Toronto FC,FC Cincinnati,MLS,final,761529
+2026-04-11,2026-04-11T18:30:00Z,,Austin FC,LA Galaxy,MLS,final,761530
+2026-04-11,2026-04-11T18:30:00Z,,CF Montréal,Philadelphia Union,MLS,final,761541
+2026-04-11,2026-04-11T20:45:00Z,,Portland Timbers,LAFC,MLS,final,761531
+2026-04-11,2026-04-11T23:30:00Z,,Charlotte FC,Nashville SC,MLS,final,761532
+2026-04-11,2026-04-11T23:30:00Z,,Inter Miami,New York Red Bulls,MLS,final,761533
+2026-04-11,2026-04-11T23:30:00Z,,New England Revolution,D.C. United,MLS,final,761535
+2026-04-11,2026-04-11T23:30:00Z,,Vancouver Whitecaps,New York City FC,MLS,final,761534
+2026-04-11,2026-04-12T00:30:00Z,,Chicago Fire,Atlanta United,MLS,final,761536
+2026-04-11,2026-04-12T00:30:00Z,,FC Dallas,St. Louis City,MLS,final,761538
+2026-04-11,2026-04-12T00:30:00Z,,Sporting Kansas City,San Jose Earthquakes,MLS,final,761537
+2026-04-11,2026-04-12T01:30:00Z,,Colorado Rapids,Houston Dynamo,MLS,final,761539
+2026-04-11,2026-04-12T02:30:00Z,,San Diego FC,Minnesota United,MLS,final,761540
+2026-04-12,2026-04-12T23:00:00Z,,Columbus Crew,Orlando City,MLS,final,761542
+2026-04-17,2026-04-18T02:30:00Z,,Vancouver Whitecaps,Sporting Kansas City,MLS,final,761544
+2026-04-18,2026-04-18T17:00:00Z,,Toronto FC,Austin FC,MLS,final,761545
+2026-04-18,2026-04-18T18:30:00Z,,CF Montréal,New York Red Bulls,MLS,final,761557
+2026-04-18,2026-04-18T20:30:00Z,,Colorado Rapids,Inter Miami,MLS,final,761546
+2026-04-18,2026-04-18T23:30:00Z,,Atlanta United,Nashville SC,MLS,final,761547
+2026-04-18,2026-04-18T23:30:00Z,,FC Cincinnati,Chicago Fire,MLS,final,761550
+2026-04-18,2026-04-18T23:30:00Z,,New England Revolution,Columbus Crew,MLS,final,761552
+2026-04-18,2026-04-18T23:30:00Z,,New York City FC,Charlotte FC,MLS,final,761551
+2026-04-18,2026-04-18T23:30:00Z,,Orlando City,Houston Dynamo,MLS,final,761549
+2026-04-18,2026-04-18T23:30:00Z,,Philadelphia Union,D.C. United,MLS,final,761548
+2026-04-18,2026-04-19T00:30:00Z,,FC Dallas,LA Galaxy,MLS,final,761554
+2026-04-18,2026-04-19T00:30:00Z,,Minnesota United,Portland Timbers,MLS,final,761553
+2026-04-18,2026-04-19T01:30:00Z,,Real Salt Lake,San Diego FC,MLS,final,761556
+2026-04-18,2026-04-19T01:30:00Z,,Seattle Sounders,St. Louis City,MLS,final,761555
+2026-04-19,2026-04-19T23:00:00Z,,LAFC,San Jose Earthquakes,MLS,final,761558
+2026-04-22,2026-04-22T23:30:00Z,,New York City FC,FC Cincinnati,MLS,final,761564
+2026-04-22,2026-04-22T23:30:00Z,,New York Red Bulls,D.C. United,MLS,final,761561
+2026-04-22,2026-04-22T23:30:00Z,,Orlando City,Charlotte FC,MLS,final,761562
+2026-04-22,2026-04-22T23:30:00Z,,Toronto FC,Philadelphia Union,MLS,final,761563
+2026-04-22,2026-04-22T23:45:00Z,,Atlanta United,New England Revolution,MLS,final,761560
+2026-04-22,2026-04-23T00:30:00Z,,FC Dallas,Minnesota United,MLS,final,761566
+2026-04-22,2026-04-23T00:30:00Z,,Houston Dynamo,San Diego FC,MLS,final,761565
+2026-04-22,2026-04-23T01:30:00Z,,Real Salt Lake,Inter Miami,MLS,final,761567
+2026-04-22,2026-04-23T01:45:00Z,,Columbus Crew,LA Galaxy,MLS,final,761559
+2026-04-22,2026-04-23T02:30:00Z,,LAFC,Colorado Rapids,MLS,final,761569
+2026-04-22,2026-04-23T02:30:00Z,,San Jose Earthquakes,Austin FC,MLS,final,761568
+2026-04-25,2026-04-25T17:00:00Z,,Toronto FC,Atlanta United,MLS,final,761570
+2026-04-25,2026-04-25T18:30:00Z,,CF Montréal,New York City FC,MLS,final,761583
+2026-04-25,2026-04-25T20:45:00Z,,Minnesota United,LAFC,MLS,final,761571
+2026-04-25,2026-04-25T23:30:00Z,,Columbus Crew,Philadelphia Union,MLS,final,761573
+2026-04-25,2026-04-25T23:30:00Z,,D.C. United,Orlando City,MLS,final,761572
+2026-04-25,2026-04-25T23:30:00Z,,FC Cincinnati,New York Red Bulls,MLS,final,761575
+2026-04-25,2026-04-25T23:30:00Z,,Inter Miami,New England Revolution,MLS,final,761574
+2026-04-25,2026-04-26T00:30:00Z,,Austin FC,Houston Dynamo,MLS,final,761578
+2026-04-25,2026-04-26T00:30:00Z,,Chicago Fire,Sporting Kansas City,MLS,final,761577
+2026-04-25,2026-04-26T00:30:00Z,,Nashville SC,Charlotte FC,MLS,final,761579
+2026-04-25,2026-04-26T00:30:00Z,,St. Louis City,San Jose Earthquakes,MLS,final,761576
+2026-04-25,2026-04-26T01:30:00Z,,San Diego FC,Portland Timbers,MLS,final,761580
+2026-04-25,2026-04-26T02:30:00Z,,Seattle Sounders,FC Dallas,MLS,final,761581
+2026-04-25,2026-04-26T02:30:00Z,,Vancouver Whitecaps,Colorado Rapids,MLS,final,761582
+2026-04-26,2026-04-26T23:00:00Z,,LA Galaxy,Real Salt Lake,MLS,final,761584
+2026-05-02,2026-05-02T17:00:00Z,,Toronto FC,San Jose Earthquakes,MLS,final,761597
+2026-05-02,2026-05-02T18:30:00Z,,Sporting Kansas City,Seattle Sounders,MLS,final,761585
+2026-05-02,2026-05-02T20:45:00Z,,Real Salt Lake,Portland Timbers,MLS,final,761586
+2026-05-02,2026-05-02T23:15:00Z,,Inter Miami,Orlando City,MLS,final,761587
+2026-05-02,2026-05-02T23:30:00Z,,Atlanta United,CF Montréal,MLS,final,761590
+2026-05-02,2026-05-02T23:30:00Z,,Columbus Crew,Minnesota United,MLS,final,761589
+2026-05-02,2026-05-02T23:30:00Z,,New England Revolution,Charlotte FC,MLS,final,761591
+2026-05-02,2026-05-02T23:30:00Z,,New York Red Bulls,FC Dallas,MLS,final,761592
+2026-05-02,2026-05-02T23:30:00Z,,Philadelphia Union,Nashville SC,MLS,final,761588
+2026-05-02,2026-05-03T00:30:00Z,,Chicago Fire,FC Cincinnati,MLS,final,761593
+2026-05-02,2026-05-03T00:30:00Z,,Houston Dynamo,Colorado Rapids,MLS,final,761594
+2026-05-02,2026-05-03T01:30:00Z,,San Diego FC,LAFC,MLS,final,761595
+2026-05-02,2026-05-03T02:30:00Z,,LA Galaxy,Vancouver Whitecaps,MLS,final,761596
+2026-05-03,2026-05-03T19:00:00Z,,New York City FC,D.C. United,MLS,final,761598
+2026-05-03,2026-05-03T21:30:00Z,,Austin FC,St. Louis City,MLS,final,761599
+2026-05-09,2026-05-09T17:00:00Z,,Toronto FC,Inter Miami,MLS,final,761611
+2026-05-09,2026-05-09T18:30:00Z,,Chicago Fire,New York Red Bulls,MLS,final,761600
+2026-05-09,2026-05-09T20:30:00Z,,CF Montréal,Orlando City,MLS,final,761610
+2026-05-09,2026-05-09T23:30:00Z,,Atlanta United,LA Galaxy,MLS,final,761602
+2026-05-09,2026-05-09T23:30:00Z,,Charlotte FC,FC Cincinnati,MLS,final,761603
+2026-05-09,2026-05-09T23:30:00Z,,New England Revolution,Philadelphia Union,MLS,final,761601
+2026-05-09,2026-05-10T00:30:00Z,,FC Dallas,Real Salt Lake,MLS,final,761604
+2026-05-09,2026-05-10T01:15:00Z,,Nashville SC,D.C. United,MLS,final,761605
+2026-05-09,2026-05-10T01:30:00Z,,Colorado Rapids,St. Louis City,MLS,final,761606
+2026-05-09,2026-05-10T02:30:00Z,,Portland Timbers,Sporting Kansas City,MLS,final,761607
+2026-05-09,2026-05-10T02:30:00Z,,San Jose Earthquakes,Vancouver Whitecaps,MLS,final,761608
+2026-05-09,2026-05-10T02:30:00Z,,Seattle Sounders,San Diego FC,MLS,final,761609
+2026-05-10,2026-05-10T20:30:00Z,,New York City FC,Columbus Crew,MLS,final,761612
+2026-05-10,2026-05-10T23:00:00Z,,Minnesota United,Austin FC,MLS,final,761613
+2026-05-10,2026-05-11T01:00:00Z,,LAFC,Houston Dynamo,MLS,final,761614
+2026-05-13,2026-05-13T23:15:00Z,,Charlotte FC,New York City FC,MLS,final,761615
+2026-05-13,2026-05-13T23:30:00Z,,CF Montréal,Portland Timbers,MLS,final,761618
+2026-05-13,2026-05-13T23:30:00Z,,D.C. United,Chicago Fire,MLS,final,761620
+2026-05-13,2026-05-13T23:30:00Z,,FC Cincinnati,Inter Miami,MLS,final,761619
+2026-05-13,2026-05-13T23:30:00Z,,New England Revolution,Nashville SC,MLS,final,761617
+2026-05-13,2026-05-13T23:30:00Z,,New York Red Bulls,Columbus Crew,MLS,final,761621
+2026-05-13,2026-05-13T23:30:00Z,,Orlando City,Philadelphia Union,MLS,final,761616
+2026-05-13,2026-05-14T00:30:00Z,,FC Dallas,Vancouver Whitecaps,MLS,final,761622
+2026-05-13,2026-05-14T00:30:00Z,,Minnesota United,Colorado Rapids,MLS,final,761624
+2026-05-13,2026-05-14T00:30:00Z,,Sporting Kansas City,LA Galaxy,MLS,final,761623
+2026-05-13,2026-05-14T00:30:00Z,,St. Louis City,LAFC,MLS,final,761625
+2026-05-13,2026-05-14T01:30:00Z,,Real Salt Lake,Houston Dynamo,MLS,final,761628
+2026-05-13,2026-05-14T01:30:00Z,,San Diego FC,Austin FC,MLS,final,761627
+2026-05-13,2026-05-14T01:30:00Z,,Seattle Sounders,San Jose Earthquakes,MLS,final,761626
+2026-05-16,2026-05-16T20:30:00Z,,CF Montréal,Chicago Fire,MLS,final,761632
+2026-05-16,2026-05-16T23:30:00Z,,Charlotte FC,Toronto FC,MLS,final,761631
+2026-05-16,2026-05-16T23:30:00Z,,D.C. United,St. Louis City,MLS,final,761630
+2026-05-16,2026-05-16T23:30:00Z,,New England Revolution,Minnesota United,MLS,final,761635
+2026-05-16,2026-05-16T23:30:00Z,,New York Red Bulls,New York City FC,MLS,final,761633
+2026-05-16,2026-05-16T23:30:00Z,,Orlando City,Atlanta United,MLS,final,761634
+2026-05-16,2026-05-16T23:30:00Z,,Philadelphia Union,Columbus Crew,MLS,final,761629
+2026-05-16,2026-05-17T00:30:00Z,,Austin FC,Sporting Kansas City,MLS,final,761637
+2026-05-16,2026-05-17T00:30:00Z,,Houston Dynamo,Vancouver Whitecaps,MLS,final,761636
+2026-05-16,2026-05-17T01:15:00Z,,Seattle Sounders,LA Galaxy,MLS,final,761638
+2026-05-16,2026-05-17T01:30:00Z,,Real Salt Lake,Colorado Rapids,MLS,final,761639
+2026-05-16,2026-05-17T01:30:00Z,,San Diego FC,FC Cincinnati,MLS,final,761640
+2026-05-16,2026-05-17T02:30:00Z,,San Jose Earthquakes,FC Dallas,MLS,final,761641
+2026-05-17,2026-05-17T22:00:00Z,,Inter Miami,Portland Timbers,MLS,final,761642
+2026-05-17,2026-05-18T00:00:00Z,,Nashville SC,LAFC,MLS,final,761643
+2026-05-23,2026-05-23T18:45:00Z,,St. Louis City,Austin FC,MLS,final,761644
+2026-05-23,2026-05-23T20:30:00Z,,Minnesota United,Real Salt Lake,MLS,final,761650
+2026-05-23,2026-05-23T23:30:00Z,,Charlotte FC,New England Revolution,MLS,final,761647
+2026-05-23,2026-05-23T23:30:00Z,,D.C. United,CF Montréal,MLS,final,761646
+2026-05-23,2026-05-23T23:30:00Z,,FC Cincinnati,Orlando City,MLS,final,761645
+2026-05-23,2026-05-24T00:30:00Z,,Chicago Fire,Toronto FC,MLS,final,761648
+2026-05-23,2026-05-24T00:30:00Z,,Nashville SC,New York City FC,MLS,final,761649
+2026-05-23,2026-05-24T00:30:00Z,,Sporting Kansas City,New York Red Bulls,MLS,final,761651
+2026-05-23,2026-05-24T01:30:00Z,,Colorado Rapids,FC Dallas,MLS,final,761654
+2026-05-23,2026-05-24T01:30:00Z,,Portland Timbers,San Jose Earthquakes,MLS,final,761653
+2026-05-23,2026-05-24T01:30:00Z,,San Diego FC,Vancouver Whitecaps,MLS,final,761652
+2026-05-23,2026-05-24T02:30:00Z,,LA Galaxy,Houston Dynamo,MLS,final,761655
+2026-05-24,2026-05-24T21:00:00Z,,Columbus Crew,Atlanta United,MLS,final,761656
+2026-05-24,2026-05-24T23:00:00Z,,Inter Miami,Philadelphia Union,MLS,final,761657
+2026-05-24,2026-05-25T01:15:00Z,,LAFC,Seattle Sounders,MLS,final,761658
+2026-07-16,2026-07-16T23:30:00Z,,CF Montréal,Toronto FC,MLS,final,761659
+2026-07-16,2026-07-17T00:30:00Z,,St. Louis City,Sporting Kansas City,MLS,final,761661
+2026-07-16,2026-07-17T02:30:00Z,,Seattle Sounders,Portland Timbers,MLS,final,761662
+2026-07-17,2026-07-18T00:10:00Z,,Nashville SC,Atlanta United,MLS,final,761663
+2026-07-17,2026-07-18T02:25:00Z,,LA Galaxy,LAFC,MLS,final,761664
+2026-07-22,2026-07-22T23:30:00Z,,Columbus Crew,New York City FC,MLS,final,761668
+2026-07-22,2026-07-22T23:30:00Z,,FC Cincinnati,Vancouver Whitecaps,MLS,final,761669
+2026-07-22,2026-07-22T23:30:00Z,,Inter Miami,Chicago Fire,MLS,final,761667
+2026-07-22,2026-07-22T23:30:00Z,,New England Revolution,Toronto FC,MLS,final,761666
+2026-07-22,2026-07-22T23:30:00Z,,Philadelphia Union,New York Red Bulls,MLS,final,761665
+2026-07-22,2026-07-23T00:15:00Z,,Charlotte FC,Atlanta United,MLS,final,761670
+2026-07-22,2026-07-23T00:30:00Z,,Houston Dynamo,D.C. United,MLS,final,761671
+2026-07-22,2026-07-23T00:30:00Z,,Nashville SC,CF Montréal,MLS,final,761673
+2026-07-22,2026-07-23T00:30:00Z,,Sporting Kansas City,Minnesota United,MLS,final,761672
+2026-07-22,2026-07-23T01:30:00Z,,Austin FC,Seattle Sounders,MLS,final,761674
+2026-07-22,2026-07-23T01:30:00Z,,Colorado Rapids,San Diego FC,MLS,final,761675
+2026-07-22,2026-07-23T02:30:00Z,,LA Galaxy,St. Louis City,MLS,final,761678
+2026-07-22,2026-07-23T02:30:00Z,,LAFC,Real Salt Lake,MLS,final,761679
+2026-07-22,2026-07-23T02:30:00Z,,Portland Timbers,FC Dallas,MLS,final,761677
+2026-07-22,2026-07-23T02:30:00Z,,San Jose Earthquakes,Orlando City,MLS,final,761676
+2026-07-25,2026-07-25T22:30:00Z,,New York Red Bulls,Charlotte FC,MLS,final,761685
+2026-07-25,2026-07-25T23:15:00Z,,Columbus Crew,FC Cincinnati,MLS,final,761680
+2026-07-25,2026-07-25T23:30:00Z,,CF Montréal,Inter Miami,MLS,final,761687
+2026-07-25,2026-07-25T23:30:00Z,,D.C. United,Toronto FC,MLS,final,761681
+2026-07-25,2026-07-25T23:30:00Z,,New England Revolution,Atlanta United,MLS,final,761682
+2026-07-25,2026-07-25T23:30:00Z,,New York City FC,Chicago Fire,MLS,final,761683
+2026-07-25,2026-07-25T23:30:00Z,,Philadelphia Union,Seattle Sounders,MLS,final,761686
+2026-07-25,2026-07-26T00:30:00Z,,Houston Dynamo,Austin FC,MLS,final,761689
+2026-07-25,2026-07-26T00:30:00Z,,Minnesota United,Vancouver Whitecaps,MLS,final,761690
+2026-07-25,2026-07-26T00:30:00Z,,St. Louis City,Colorado Rapids,MLS,final,761688
+2026-07-25,2026-07-26T00:46:00Z,,Orlando City,Nashville SC,MLS,final,761684
+2026-07-25,2026-07-26T01:30:00Z,,San Diego FC,FC Dallas,MLS,final,761691
+2026-07-25,2026-07-26T02:30:00Z,,LAFC,Sporting Kansas City,MLS,final,761694
+2026-07-25,2026-07-26T02:30:00Z,,Portland Timbers,Real Salt Lake,MLS,final,761692
+2026-07-25,2026-07-26T02:30:00Z,,San Jose Earthquakes,LA Galaxy,MLS,final,761693
+2026-07-31,2026-07-31T23:30:00Z,,New York City FC,Toronto FC,MLS,final,761695
+2026-08-01,2026-08-01T23:30:00Z,,CF Montréal,New England Revolution,MLS,final,761697
+2026-08-01,2026-08-01T23:30:00Z,,D.C. United,Nashville SC,MLS,final,761699
+2026-08-01,2026-08-01T23:30:00Z,,New York Red Bulls,Orlando City,MLS,final,761696
+2026-08-01,2026-08-01T23:30:00Z,,Philadelphia Union,Atlanta United,MLS,final,761702
+2026-08-01,2026-08-01T23:30:00Z,,Vancouver Whitecaps,LAFC,MLS,final,761698
+2026-08-01,2026-08-02T00:10:00Z,,Inter Miami,Columbus Crew,MLS,final,761701
+2026-08-01,2026-08-02T00:30:00Z,,Chicago Fire,Charlotte FC,MLS,final,761704
+2026-08-01,2026-08-02T00:30:00Z,,Minnesota United,San Diego FC,MLS,final,761703
+2026-08-01,2026-08-02T00:30:00Z,,Sporting Kansas City,Houston Dynamo,MLS,final,761706
+2026-08-01,2026-08-02T00:30:00Z,,St. Louis City,Real Salt Lake,MLS,final,761705
+2026-08-01,2026-08-02T01:30:00Z,,Colorado Rapids,Austin FC,MLS,final,761707
+2026-08-01,2026-08-02T01:46:00Z,,FC Cincinnati,San Jose Earthquakes,MLS,final,761700
+2026-08-01,2026-08-02T02:30:00Z,,LA Galaxy,FC Dallas,MLS,final,761709
+2026-08-01,2026-08-02T02:45:00Z,,Portland Timbers,Seattle Sounders,MLS,final,761708
+2026-08-08,2026-08-08T20:30:00Z,,New England Revolution,Houston Dynamo,MLS,final,761469
+2026-08-15,2026-08-15T23:30:00Z,,Atlanta United,New York Red Bulls,MLS,final,761712
+2026-08-15,2026-08-15T23:30:00Z,,CF Montréal,D.C. United,MLS,final,761711
+2026-08-15,2026-08-15T23:30:00Z,,Charlotte FC,Columbus Crew,MLS,final,761710
+2026-08-15,2026-08-15T23:30:00Z,,Orlando City,FC Cincinnati,MLS,final,761713
+2026-08-15,2026-08-15T23:30:00Z,,Toronto FC,New England Revolution,MLS,final,761714
+2026-08-15,2026-08-16T00:30:00Z,,Houston Dynamo,LA Galaxy,MLS,final,761715
+2026-08-15,2026-08-16T00:30:00Z,,Nashville SC,Inter Miami,MLS,final,761716
+2026-08-15,2026-08-16T01:30:00Z,,Colorado Rapids,Sporting Kansas City,MLS,final,761718
+2026-08-15,2026-08-16T01:30:00Z,,Real Salt Lake,Minnesota United,MLS,final,761719
+2026-08-15,2026-08-16T02:30:00Z,,LAFC,San Diego FC,MLS,final,761720
+2026-08-15,2026-08-16T02:30:00Z,,San Jose Earthquakes,St. Louis City,MLS,final,761721
+2026-08-16,2026-08-16T22:00:00Z,,Chicago Fire,Portland Timbers,MLS,final,761723
+2026-08-16,2026-08-16T22:00:00Z,,New York City FC,Philadelphia Union,MLS,final,761722
+2026-08-16,2026-08-17T00:30:00Z,,Austin FC,FC Dallas,MLS,final,761717
+2026-08-16,2026-08-17T02:30:00Z,,Seattle Sounders,Vancouver Whitecaps,MLS,final,761724
+2026-08-19,2026-08-19T23:30:00Z,,Columbus Crew,CF Montréal,MLS,final,761726
+2026-08-19,2026-08-19T23:30:00Z,,D.C. United,New England Revolution,MLS,final,761725
+2026-08-19,2026-08-19T23:30:00Z,,FC Cincinnati,New York City FC,MLS,final,761730
+2026-08-19,2026-08-19T23:30:00Z,,New York Red Bulls,Nashville SC,MLS,final,761728
+2026-08-19,2026-08-19T23:30:00Z,,Orlando City,Chicago Fire,MLS,final,761729
+2026-08-19,2026-08-19T23:30:00Z,,Philadelphia Union,Inter Miami,MLS,final,761727
+2026-08-19,2026-08-19T23:30:00Z,,Toronto FC,Charlotte FC,MLS,final,761731
+2026-08-19,2026-08-20T00:00:00Z,,Sporting Kansas City,St. Louis City,MLS,final,761732
+2026-08-19,2026-08-20T00:30:00Z,,Minnesota United,Atlanta United,MLS,final,761733
+2026-08-19,2026-08-20T01:30:00Z,,Colorado Rapids,LAFC,MLS,final,761734
+2026-08-19,2026-08-20T01:30:00Z,,Real Salt Lake,FC Dallas,MLS,final,761735
+2026-08-19,2026-08-20T01:30:00Z,,Seattle Sounders,Austin FC,MLS,final,761736
+2026-08-19,2026-08-20T02:30:00Z,,LA Galaxy,San Jose Earthquakes,MLS,final,761738
+2026-08-19,2026-08-20T02:30:00Z,,Portland Timbers,San Diego FC,MLS,final,761737
+2026-08-19,2026-08-20T02:30:00Z,,Vancouver Whitecaps,Houston Dynamo,MLS,final,761739
+2026-08-22,2026-08-22T23:30:00Z,,CF Montréal,LA Galaxy,MLS,final,761745
+2026-08-22,2026-08-22T23:30:00Z,,Charlotte FC,D.C. United,MLS,final,761741
+2026-08-22,2026-08-22T23:30:00Z,,FC Cincinnati,Seattle Sounders,MLS,final,761743
+2026-08-22,2026-08-22T23:30:00Z,,Inter Miami,Toronto FC,MLS,final,761742
+2026-08-22,2026-08-22T23:30:00Z,,New York Red Bulls,Chicago Fire,MLS,final,761744
+2026-08-22,2026-08-22T23:30:00Z,,Orlando City,Real Salt Lake,MLS,final,761740
+2026-08-22,2026-08-23T00:30:00Z,,Nashville SC,Columbus Crew,MLS,final,761746
+2026-08-22,2026-08-23T00:30:00Z,,St. Louis City,Houston Dynamo,MLS,final,761747
+2026-08-22,2026-08-23T01:00:00Z,,Austin FC,Philadelphia Union,MLS,final,761748
+2026-08-22,2026-08-23T01:30:00Z,,Vancouver Whitecaps,FC Dallas,MLS,final,761749
+2026-08-22,2026-08-23T02:30:00Z,,LAFC,Portland Timbers,MLS,final,761751
+2026-08-22,2026-08-23T02:30:00Z,,San Diego FC,Colorado Rapids,MLS,final,761750
+2026-08-22,2026-08-23T02:30:00Z,,San Jose Earthquakes,Minnesota United,MLS,final,761752
+2026-08-23,2026-08-23T20:30:00Z,,New England Revolution,New York City FC,MLS,final,761753
+2026-08-23,2026-08-23T23:00:00Z,,Atlanta United,Sporting Kansas City,MLS,final,761754
+2026-08-29,2026-08-29T20:30:00Z,,Seattle Sounders,Chicago Fire,MLS,final,761755
+2026-08-29,2026-08-29T23:30:00Z,,Atlanta United,Charlotte FC,MLS,final,761759
+2026-08-29,2026-08-29T23:30:00Z,,D.C. United,LAFC,MLS,final,761756
+2026-08-29,2026-08-29T23:30:00Z,,Inter Miami,CF Montréal,MLS,final,761757
+2026-08-29,2026-08-29T23:30:00Z,,New York Red Bulls,Philadelphia Union,MLS,final,761761
+2026-08-29,2026-08-29T23:30:00Z,,Toronto FC,New York City FC,MLS,final,761760
+2026-08-29,2026-08-30T00:30:00Z,,Houston Dynamo,San Jose Earthquakes,MLS,final,761765
+2026-08-29,2026-08-30T00:30:00Z,,Minnesota United,Orlando City,MLS,final,761763
+2026-08-29,2026-08-30T00:30:00Z,,Nashville SC,FC Cincinnati,MLS,final,761764
+2026-08-29,2026-08-30T00:30:00Z,,Sporting Kansas City,Vancouver Whitecaps,MLS,final,761762
+2026-08-29,2026-08-30T01:30:00Z,,Colorado Rapids,Real Salt Lake,MLS,final,761766
+2026-08-29,2026-08-30T02:30:00Z,,Portland Timbers,Austin FC,MLS,final,761768
+2026-08-29,2026-08-30T02:30:00Z,,San Diego FC,LA Galaxy,MLS,final,761767
+2026-08-30,2026-08-30T20:30:00Z,,Columbus Crew,New England Revolution,MLS,final,761758
+2026-08-30,2026-08-30T23:00:00Z,,St. Louis City,FC Dallas,MLS,final,761769
+2026-09-04,2026-09-04T23:30:00Z,,New York City FC,Nashville SC,MLS,final,761770
+2026-09-05,2026-09-05T23:30:00Z,,Charlotte FC,Houston Dynamo,MLS,final,761774
+2026-09-05,2026-09-05T23:30:00Z,,Columbus Crew,Colorado Rapids,MLS,final,761775
+2026-09-05,2026-09-05T23:30:00Z,,Orlando City,San Diego FC,MLS,final,761771
+2026-09-05,2026-09-05T23:30:00Z,,Philadelphia Union,CF Montréal,MLS,final,761772
+2026-09-05,2026-09-05T23:30:00Z,,Toronto FC,Chicago Fire,MLS,final,761776
+2026-09-05,2026-09-06T00:30:00Z,,Austin FC,San Jose Earthquakes,MLS,final,761778
+2026-09-05,2026-09-06T00:30:00Z,,FC Dallas,Sporting Kansas City,MLS,final,761779
+2026-09-05,2026-09-06T00:30:00Z,,Seattle Sounders,New York Red Bulls,MLS,final,761780
+2026-09-05,2026-09-06T01:05:00Z,,Inter Miami,Atlanta United,MLS,final,761777
+2026-09-05,2026-09-06T01:30:00Z,,LA Galaxy,New England Revolution,MLS,final,761782
+2026-09-05,2026-09-06T01:30:00Z,,Real Salt Lake,LAFC,MLS,final,761781
+2026-09-05,2026-09-06T02:30:00Z,,Portland Timbers,Minnesota United,MLS,final,761783
+2026-09-05,2026-09-06T02:30:00Z,,Vancouver Whitecaps,St. Louis City,MLS,final,761784
+2026-09-09,2026-09-09T23:30:00Z,,Atlanta United,Orlando City,MLS,final,761787
+2026-09-09,2026-09-09T23:30:00Z,,CF Montréal,Charlotte FC,MLS,final,761785
+2026-09-09,2026-09-09T23:30:00Z,,D.C. United,Columbus Crew,MLS,final,761789
+2026-09-09,2026-09-09T23:30:00Z,,Toronto FC,Nashville SC,MLS,final,761790
+2026-09-09,2026-09-09T23:45:00Z,,Philadelphia Union,FC Cincinnati,MLS,final,761786
+2026-09-09,2026-09-10T00:00:00Z,,New York City FC,New England Revolution,MLS,final,761788
+2026-09-09,2026-09-10T00:30:00Z,,Austin FC,Colorado Rapids,MLS,final,761794
+2026-09-09,2026-09-10T00:30:00Z,,Chicago Fire,Inter Miami,MLS,final,761792
+2026-09-09,2026-09-10T00:30:00Z,,Houston Dynamo,Real Salt Lake,MLS,final,761791
+2026-09-09,2026-09-10T00:30:00Z,,Minnesota United,FC Dallas,MLS,final,761793
+2026-09-09,2026-09-10T02:30:00Z,,LAFC,New York Red Bulls,MLS,final,761795
+2026-09-09,2026-09-10T02:30:00Z,,Portland Timbers,St. Louis City,MLS,final,761796
+2026-09-09,2026-09-10T02:30:00Z,,San Diego FC,San Jose Earthquakes,MLS,final,761797
+2026-09-09,2026-09-10T02:30:00Z,,Vancouver Whitecaps,LA Galaxy,MLS,final,761799
+2026-09-12,2026-09-12T23:30:00Z,,Columbus Crew,New York Red Bulls,MLS,final,761804
+2026-09-12,2026-09-12T23:30:00Z,,D.C. United,Atlanta United,MLS,final,761803
+2026-09-12,2026-09-12T23:30:00Z,,FC Cincinnati,Charlotte FC,MLS,final,761802
+2026-09-12,2026-09-12T23:30:00Z,,Inter Miami,Nashville SC,MLS,final,761800
+2026-09-12,2026-09-12T23:30:00Z,,Orlando City,Toronto FC,MLS,final,761801
+2026-09-12,2026-09-13T00:30:00Z,,FC Dallas,Portland Timbers,MLS,final,761805
+2026-09-12,2026-09-13T00:30:00Z,,Sporting Kansas City,LAFC,MLS,final,761806
+2026-09-12,2026-09-13T00:30:00Z,,St. Louis City,Minnesota United,MLS,final,761807
+2026-09-12,2026-09-13T01:30:00Z,,Colorado Rapids,CF Montréal,MLS,final,761808
+2026-09-12,2026-09-13T01:30:00Z,,Real Salt Lake,New York City FC,MLS,final,761809
+2026-09-12,2026-09-13T02:30:00Z,,LA Galaxy,Seattle Sounders,MLS,final,761811
+2026-09-12,2026-09-13T02:30:00Z,,San Jose Earthquakes,Houston Dynamo,MLS,final,761810
+2026-09-13,2026-09-13T21:30:00Z,,Chicago Fire,New England Revolution,MLS,final,761812
+2026-09-13,2026-09-13T22:30:00Z,,Vancouver Whitecaps,Austin FC,MLS,final,761813
+2026-09-13,2026-09-14T01:00:00Z,,San Diego FC,Philadelphia Union,MLS,final,761814
+2026-09-18,2026-09-18T23:30:00Z,,New York City FC,New York Red Bulls,MLS,final,761815
+2026-09-19,2026-09-19T23:30:00Z,,CF Montréal,Columbus Crew,MLS,final,761818
+2026-09-19,2026-09-19T23:30:00Z,,D.C. United,Charlotte FC,MLS,final,761819
+2026-09-19,2026-09-19T23:30:00Z,,New England Revolution,Orlando City,MLS,final,761816
+2026-09-19,2026-09-19T23:30:00Z,,San Jose Earthquakes,LAFC,MLS,final,761817
+2026-09-19,2026-09-20T00:30:00Z,,FC Dallas,Austin FC,MLS,final,761822
+2026-09-19,2026-09-20T00:30:00Z,,Houston Dynamo,FC Cincinnati,MLS,final,761820
+2026-09-19,2026-09-20T00:30:00Z,,Minnesota United,LA Galaxy,MLS,final,761821
+2026-09-19,2026-09-20T00:30:00Z,,Sporting Kansas City,Philadelphia Union,MLS,final,761823
+2026-09-19,2026-09-20T00:30:00Z,,St. Louis City,Toronto FC,MLS,final,761824
+2026-09-19,2026-09-20T01:30:00Z,,Colorado Rapids,Seattle Sounders,MLS,final,761826
+2026-09-19,2026-09-20T01:30:00Z,,Nashville SC,Chicago Fire,MLS,final,761827
+2026-09-19,2026-09-20T01:30:00Z,,Real Salt Lake,Vancouver Whitecaps,MLS,final,761825
+2026-09-19,2026-09-20T02:30:00Z,,Portland Timbers,Atlanta United,MLS,final,761828
+2026-09-20,2026-09-20T23:00:00Z,,Inter Miami,San Diego FC,MLS,final,761829
+2026-09-23,2026-09-24T01:30:00Z,,Seattle Sounders,Real Salt Lake,MLS,final,761543
+2026-09-26,2026-09-26T23:30:00Z,,Atlanta United,New York City FC,MLS,final,761830
+2026-09-26,2026-09-26T23:30:00Z,,CF Montréal,FC Cincinnati,MLS,final,761831
+2026-09-26,2026-09-26T23:30:00Z,,Charlotte FC,Chicago Fire,MLS,final,761832
+2026-09-26,2026-09-26T23:30:00Z,,Philadelphia Union,Orlando City,MLS,final,761834
+2026-09-26,2026-09-27T00:30:00Z,,Austin FC,San Diego FC,MLS,final,761839
+2026-09-26,2026-09-27T00:30:00Z,,FC Dallas,LAFC,MLS,final,761835
+2026-09-26,2026-09-27T00:30:00Z,,Houston Dynamo,Sporting Kansas City,MLS,final,761836
+2026-09-26,2026-09-27T00:30:00Z,,Nashville SC,Toronto FC,MLS,final,761838
+2026-09-26,2026-09-27T00:30:00Z,,Seattle Sounders,Minnesota United,MLS,final,761837
+2026-09-26,2026-09-27T01:30:00Z,,Real Salt Lake,New England Revolution,MLS,final,761840
+2026-09-26,2026-09-27T02:30:00Z,,LA Galaxy,Colorado Rapids,MLS,final,761841
+2026-09-26,2026-09-27T02:30:00Z,,San Jose Earthquakes,Portland Timbers,MLS,final,761843
+2026-09-26,2026-09-27T02:30:00Z,,Vancouver Whitecaps,D.C. United,MLS,final,761842
+2026-09-27,2026-09-27T23:00:00Z,,Columbus Crew,Inter Miami,MLS,final,761844
+2026-09-30,2026-09-30T23:30:00Z,,New York Red Bulls,St. Louis City,MLS,final,761833
+2026-10-01,2026-10-02T01:30:00Z,,Seattle Sounders,Sporting Kansas City,MLS,final,761798
+2026-10-06,2026-10-07T00:30:00Z,,Chicago Fire,Vancouver Whitecaps,MLS,final,761660
+2026-10-10,2026-10-10T17:00:00Z,,Toronto FC,CF Montréal,MLS,final,761845
+2026-10-10,2026-10-10T18:30:00Z,,Chicago Fire,New York City FC,MLS,final,761846
+2026-10-10,2026-10-10T23:30:00Z,,Atlanta United,FC Cincinnati,MLS,final,761850
+2026-10-10,2026-10-10T23:30:00Z,,Charlotte FC,FC Dallas,MLS,final,761852
+2026-10-10,2026-10-10T23:30:00Z,,Inter Miami,D.C. United,MLS,final,761847
+2026-10-10,2026-10-10T23:30:00Z,,New England Revolution,Seattle Sounders,MLS,final,761851
+2026-10-10,2026-10-10T23:30:00Z,,New York Red Bulls,San Diego FC,MLS,final,761853
+2026-10-10,2026-10-10T23:30:00Z,,Orlando City,Columbus Crew,MLS,final,761848
+2026-10-10,2026-10-10T23:30:00Z,,Philadelphia Union,Real Salt Lake,MLS,final,761849
+2026-10-10,2026-10-11T00:30:00Z,,Austin FC,Nashville SC,MLS,final,761856
+2026-10-10,2026-10-11T00:30:00Z,,Minnesota United,Houston Dynamo,MLS,final,761854
+2026-10-10,2026-10-11T00:30:00Z,,Sporting Kansas City,Portland Timbers,MLS,final,761855
+2026-10-10,2026-10-11T01:30:00Z,,Colorado Rapids,San Jose Earthquakes,MLS,final,761857
+2026-10-10,2026-10-11T02:30:00Z,,LAFC,Vancouver Whitecaps,MLS,final,761858
+2026-10-11,2026-10-11T23:00:00Z,,St. Louis City,LA Galaxy,MLS,final,761859
+2026-10-14,2026-10-14T23:30:00Z,,CF Montréal,Atlanta United,MLS,final,761864
+2026-10-14,2026-10-14T23:30:00Z,,Columbus Crew,Charlotte FC,MLS,final,761865
+2026-10-14,2026-10-14T23:30:00Z,,D.C. United,New York Red Bulls,MLS,final,761863
+2026-10-14,2026-10-14T23:30:00Z,,FC Cincinnati,New England Revolution,MLS,final,761862
+2026-10-14,2026-10-14T23:30:00Z,,Inter Miami,New York City FC,MLS,final,761861
+2026-10-14,2026-10-14T23:30:00Z,,Toronto FC,Orlando City,MLS,final,761860
+2026-10-14,2026-10-15T00:30:00Z,,Chicago Fire,Philadelphia Union,MLS,final,761869
+2026-10-14,2026-10-15T00:30:00Z,,FC Dallas,Seattle Sounders,MLS,final,761867
+2026-10-14,2026-10-15T00:30:00Z,,Nashville SC,Sporting Kansas City,MLS,final,761866
+2026-10-14,2026-10-15T00:30:00Z,,St. Louis City,Vancouver Whitecaps,MLS,final,761868
+2026-10-14,2026-10-15T01:30:00Z,,Colorado Rapids,Minnesota United,MLS,final,761871
+2026-10-14,2026-10-15T01:30:00Z,,Real Salt Lake,San Jose Earthquakes,MLS,final,761870
+2026-10-14,2026-10-15T02:30:00Z,,LA Galaxy,Portland Timbers,MLS,final,761874
+2026-10-14,2026-10-15T02:30:00Z,,LAFC,Austin FC,MLS,final,761873
+2026-10-14,2026-10-15T02:30:00Z,,San Diego FC,Houston Dynamo,MLS,final,761872
+2026-10-17,2026-10-17T18:30:00Z,,Philadelphia Union,Charlotte FC,MLS,final,761875
+2026-10-17,2026-10-17T20:30:00Z,,Minnesota United,St. Louis City,MLS,final,761876
+2026-10-17,2026-10-17T23:30:00Z,,Atlanta United,Inter Miami,MLS,final,761880
+2026-10-17,2026-10-17T23:30:00Z,,New England Revolution,Chicago Fire,MLS,final,761879
+2026-10-17,2026-10-17T23:30:00Z,,New York City FC,LAFC,MLS,final,761877
+2026-10-17,2026-10-17T23:30:00Z,,New York Red Bulls,Toronto FC,MLS,final,761878
+2026-10-17,2026-10-17T23:30:00Z,,Orlando City,D.C. United,MLS,final,761881
+2026-10-17,2026-10-18T00:30:00Z,,Austin FC,Vancouver Whitecaps,MLS,final,761882
+2026-10-17,2026-10-18T00:30:00Z,,Houston Dynamo,FC Dallas,MLS,final,761883
+2026-10-17,2026-10-18T00:30:00Z,,Sporting Kansas City,Real Salt Lake,MLS,final,761884
+2026-10-17,2026-10-18T02:30:00Z,,LA Galaxy,San Diego FC,MLS,final,761887
+2026-10-17,2026-10-18T02:30:00Z,,Portland Timbers,Colorado Rapids,MLS,final,761888
+2026-10-17,2026-10-18T02:30:00Z,,San Jose Earthquakes,Nashville SC,MLS,final,761886
+2026-10-17,2026-10-18T02:30:00Z,,Seattle Sounders,CF Montréal,MLS,final,761885
+2026-10-18,2026-10-18T21:00:00Z,,FC Cincinnati,Columbus Crew,MLS,final,761889
+2026-10-21,2026-10-21T23:00:00Z,,FC Cincinnati,D.C. United,MLS,final,761773
+2026-10-24,2026-10-24T17:30:00Z,,CF Montréal,Nashville SC,MLS,final,761903
+2026-10-24,2026-10-24T19:30:00Z,,Columbus Crew,Toronto FC,MLS,final,761890
+2026-10-24,2026-10-24T21:30:00Z,,New York Red Bulls,Inter Miami,MLS,final,761891
+2026-10-24,2026-10-24T23:30:00Z,,Atlanta United,Chicago Fire,MLS,final,761893
+2026-10-24,2026-10-24T23:30:00Z,,D.C. United,FC Cincinnati,MLS,final,761895
+2026-10-24,2026-10-24T23:30:00Z,,Orlando City,New York City FC,MLS,final,761892
+2026-10-24,2026-10-24T23:30:00Z,,Philadelphia Union,New England Revolution,MLS,final,761894
+2026-10-24,2026-10-25T00:30:00Z,,FC Dallas,San Jose Earthquakes,MLS,final,761900
+2026-10-24,2026-10-25T00:30:00Z,,Houston Dynamo,Minnesota United,MLS,final,761896
+2026-10-24,2026-10-25T00:30:00Z,,Sporting Kansas City,Austin FC,MLS,final,761899
+2026-10-24,2026-10-25T01:30:00Z,,Colorado Rapids,Vancouver Whitecaps,MLS,final,761897
+2026-10-24,2026-10-25T01:30:00Z,,Real Salt Lake,St. Louis City,MLS,final,761898
+2026-10-24,2026-10-25T02:30:00Z,,Portland Timbers,Charlotte FC,MLS,final,761902
+2026-10-24,2026-10-25T02:30:00Z,,San Diego FC,Seattle Sounders,MLS,final,761901
+2026-10-25,2026-10-26T01:00:00Z,,LAFC,LA Galaxy,MLS,final,761904
+2026-10-28,2026-10-28T23:30:00Z,,Charlotte FC,CF Montréal,MLS,final,761907
+2026-10-28,2026-10-28T23:30:00Z,,Inter Miami,FC Cincinnati,MLS,final,761908
+2026-10-28,2026-10-28T23:30:00Z,,New England Revolution,New York Red Bulls,MLS,final,761909
+2026-10-28,2026-10-28T23:30:00Z,,New York City FC,Atlanta United,MLS,final,761905
+2026-10-28,2026-10-28T23:30:00Z,,Toronto FC,D.C. United,MLS,final,761906
+2026-10-28,2026-10-29T00:30:00Z,,Austin FC,Real Salt Lake,MLS,final,761910
+2026-10-28,2026-10-29T00:30:00Z,,Chicago Fire,Orlando City,MLS,final,761911
+2026-10-28,2026-10-29T00:30:00Z,,FC Dallas,Columbus Crew,MLS,final,761912
+2026-10-28,2026-10-29T00:30:00Z,,Minnesota United,Sporting Kansas City,MLS,final,761913
+2026-10-28,2026-10-29T00:30:00Z,,Nashville SC,Philadelphia Union,MLS,final,761914
+2026-10-28,2026-10-29T00:30:00Z,,St. Louis City,Portland Timbers,MLS,final,761915
+2026-10-28,2026-10-29T02:30:00Z,,San Jose Earthquakes,Colorado Rapids,MLS,final,761917
+2026-10-28,2026-10-29T02:30:00Z,,Seattle Sounders,Houston Dynamo,MLS,final,761916
+2026-10-28,2026-10-29T02:30:00Z,,Vancouver Whitecaps,San Diego FC,MLS,final,761918
+2026-10-31,2026-10-31T17:00:00Z,,Charlotte FC,Orlando City,MLS,final,761922
+2026-10-31,2026-10-31T18:00:00Z,,Columbus Crew,D.C. United,MLS,final,761924
+2026-10-31,2026-10-31T18:00:00Z,,FC Cincinnati,Philadelphia Union,MLS,final,761919
+2026-10-31,2026-10-31T18:00:00Z,,New York City FC,CF Montréal,MLS,final,761930
+2026-10-31,2026-10-31T19:00:00Z,,Sporting Kansas City,FC Dallas,MLS,final,761928
+2026-10-31,2026-10-31T19:00:00Z,,St. Louis City,San Diego FC,MLS,final,761926
+2026-10-31,2026-10-31T21:00:00Z,,LA Galaxy,Austin FC,MLS,final,761925
+2026-10-31,2026-10-31T21:00:00Z,,San Jose Earthquakes,Real Salt Lake,MLS,final,761929
+2026-10-31,2026-11-01T01:30:00Z,,Colorado Rapids,Chicago Fire,MLS,final,761923
+2026-11-01,2026-11-01T20:30:00Z,,Vancouver Whitecaps,Seattle Sounders,MLS,final,761927
+2026-11-01,2026-11-01T21:30:00Z,,Atlanta United,Toronto FC,MLS,final,761931
+2026-11-01,2026-11-01T21:30:00Z,,Nashville SC,New York Red Bulls,MLS,final,761920
+2026-11-01,2026-11-02T00:00:00Z,,New England Revolution,Inter Miami,MLS,final,761932
+2026-11-01,2026-11-02T01:30:00Z,,LAFC,Minnesota United,MLS,final,761921
+2026-11-01,2026-11-02T02:45:00Z,,Portland Timbers,Houston Dynamo,MLS,final,761933
+2026-11-07,2026-11-07T21:00:00Z,,CF Montréal,Vancouver Whitecaps,MLS,final,761934
+2026-11-07,2026-11-07T21:00:00Z,,Chicago Fire,Columbus Crew,MLS,final,761935
+2026-11-07,2026-11-07T21:00:00Z,,D.C. United,New York City FC,MLS,final,761936
+2026-11-07,2026-11-07T21:00:00Z,,FC Cincinnati,Nashville SC,MLS,final,761937
+2026-11-07,2026-11-07T21:00:00Z,,Inter Miami,Charlotte FC,MLS,final,761938
+2026-11-07,2026-11-07T21:00:00Z,,New York Red Bulls,Atlanta United,MLS,final,761939
+2026-11-07,2026-11-07T21:00:00Z,,Orlando City,New England Revolution,MLS,final,761940
+2026-11-07,2026-11-07T21:00:00Z,,Philadelphia Union,Toronto FC,MLS,final,761941
+2026-11-07,2026-11-08T00:00:00Z,,Austin FC,Portland Timbers,MLS,final,761942
+2026-11-07,2026-11-08T00:00:00Z,,FC Dallas,Colorado Rapids,MLS,final,761943
+2026-11-07,2026-11-08T00:00:00Z,,Houston Dynamo,St. Louis City,MLS,final,761944
+2026-11-07,2026-11-08T00:00:00Z,,Minnesota United,San Jose Earthquakes,MLS,final,761945
+2026-11-07,2026-11-08T00:00:00Z,,Real Salt Lake,LA Galaxy,MLS,final,761946
+2026-11-07,2026-11-08T00:00:00Z,,San Diego FC,Sporting Kansas City,MLS,final,761947
+2026-11-07,2026-11-08T00:00:00Z,,Seattle Sounders,LAFC,MLS,final,761948
+2026-11-19,2026-11-20T00:30:00Z,wild-card,Orlando City,FC Cincinnati,MLS Cup Playoffs,final,401933535
+2026-11-19,2026-11-20T03:00:00Z,wild-card,Seattle Sounders,Real Salt Lake,MLS Cup Playoffs,final,401933555
+2026-11-21,2026-11-21T19:00:00Z,round-one,New England Revolution,Philadelphia Union,MLS Cup Playoffs,final,401933733
+2026-11-21,2026-11-21T21:00:00Z,round-one,FC Dallas,Portland Timbers,MLS Cup Playoffs,final,401933732
+2026-11-21,2026-11-21T23:00:00Z,round-one,Inter Miami,Columbus Crew,MLS Cup Playoffs,final,401933739
+2026-11-22,2026-11-22T21:00:00Z,round-one,Nashville SC,FC Cincinnati,MLS Cup Playoffs,final,401933731
+2026-11-22,2026-11-22T23:30:00Z,round-one,Chicago Fire,Charlotte FC,MLS Cup Playoffs,final,401933730
+2026-11-22,2026-11-23T01:30:00Z,round-one,Vancouver Whitecaps,Real Salt Lake,MLS Cup Playoffs,final,401933729
+2026-11-23,2026-11-24T01:15:00Z,round-one,St. Louis City,LAFC,MLS Cup Playoffs,final,401933728
+2026-11-24,2026-11-25T03:00:00Z,round-one,San Jose Earthquakes,Houston Dynamo,MLS Cup Playoffs,final,401933738
+2026-11-27,2026-11-28T01:00:00Z,round-one,Columbus Crew,Inter Miami,MLS Cup Playoffs,final,401933727
+2026-11-27,2026-11-28T03:00:00Z,round-one,Real Salt Lake,Vancouver Whitecaps,MLS Cup Playoffs,final,401933725
+2026-11-28,2026-11-28T17:30:00Z,round-one,Charlotte FC,Chicago Fire,MLS Cup Playoffs,final,401933737
+2026-11-28,2026-11-28T19:30:00Z,round-one,Houston Dynamo,San Jose Earthquakes,MLS Cup Playoffs,final,401933724
+2026-11-28,2026-11-28T21:30:00Z,round-one,Philadelphia Union,New England Revolution,MLS Cup Playoffs,final,401933723
+2026-11-28,2026-11-28T23:30:00Z,round-one,FC Cincinnati,Nashville SC,MLS Cup Playoffs,final,401933722
+2026-11-28,2026-11-29T01:30:00Z,round-one,LAFC,St. Louis City,MLS Cup Playoffs,final,401933726
+2026-11-28,2026-11-29T04:00:00Z,round-one,Portland Timbers,FC Dallas,MLS Cup Playoffs,final,401933721
+2026-12-02,2026-12-03T00:00:00Z,round-one,New England Revolution,Philadelphia Union,MLS Cup Playoffs,final,401933719
+2026-12-02,2026-12-03T01:30:00Z,round-one,St. Louis City,LAFC,MLS Cup Playoffs,final,401933735
+2026-12-02,2026-12-03T03:00:00Z,round-one,San Jose Earthquakes,Houston Dynamo,MLS Cup Playoffs,final,401933715
+2026-12-05,2026-12-06T00:30:00Z,semifinals,New England Revolution,Columbus Crew,MLS Cup Playoffs,final,401937601
+2026-12-06,2026-12-06T17:00:00Z,semifinals,Charlotte FC,FC Cincinnati,MLS Cup Playoffs,final,401937455
+2026-12-06,2026-12-06T20:30:00Z,semifinals,FC Dallas,St. Louis City,MLS Cup Playoffs,final,401937600
+2026-12-06,2026-12-06T23:30:00Z,semifinals,Vancouver Whitecaps,San Jose Earthquakes,MLS Cup Playoffs,final,401937447
+2026-12-12,2026-12-12T23:30:00Z,final,New England Revolution,Charlotte FC,MLS Cup Playoffs,scheduled,401938766
+2026-12-12,2026-12-13T02:00:00Z,final,Vancouver Whitecaps,St. Louis City,MLS Cup Playoffs,scheduled,401938810

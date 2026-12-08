@@ -1,0 +1,3 @@
+source,enabled,weight,note
+market_recent,y,1.0,Kalman filter on closing lines
+xg,y,0.15,expected goals blend (American Soccer Analysis)

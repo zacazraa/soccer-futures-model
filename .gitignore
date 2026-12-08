@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# everything the scripts write
+outputs/
+data/ratings/blend.csv
+data/market/
+data/ratings/sources.csv
