@@ -367,10 +367,15 @@ tr.sel-row>td{background:var(--fav)!important}
 #hand-save{display:none!important}
 .about{display:grid;grid-template-columns:1.25fr 1fr;gap:14px;margin-bottom:14px}
 .about .card{margin:0}
-.about .txt{padding:10px 14px 14px;font-size:13.5px;line-height:1.55;color:var(--text,#e6e6e6)}
+.about .txt{padding:10px 14px 14px;font-size:13.5px;line-height:1.55;color:#fff}
 .about .txt p{margin:0 0 8px}.about .txt p:last-child{margin:0}
 .about .txt ul{margin:0;padding-left:18px}.about .txt li{margin:0 0 6px}
-.about .txt .dim{color:var(--muted)}
+.about .txt b{color:#fff}
+#tab-games .card.gm,#tab-bracket .card.brc{max-width:1560px}
+#gvSeg{display:none!important}
+#weeks tbody td{font-size:13px!important;padding-top:8px!important;padding-bottom:8px!important}
+#weeks thead th{font-size:11px!important;padding-top:6px!important;padding-bottom:6px!important}
+#tab-bracket .mg,#tab-bracket .mc-t .od,#brView{display:none!important}
 @media (max-width:820px){.about{grid-template-columns:1fr}}
 </style>
 <header class="top"><div class="in">
@@ -386,15 +391,15 @@ tr.sel-row>td{background:var(--fav)!important}
 
 <section class="panel" role="tabpanel" id="tab-ratings">
   <div class="about">
-    <div class="card"><h2>About this model</h2><div class="txt">
-      <p>Zac Azra's MLS playoff model, shown exactly as it stood on the morning of <b>Nov 19, 2026</b>, before the playoffs began.</p>
-      <p>It rates every club from two sources: betting-market prices (85%) and expected goals (15%, a stat for the quality of chances a team creates and allows). Then it plays out the rest of the season and the playoffs 200,000 times to get each club's chances.</p>
-      <p class="dim">Click any club for its details. Change a rating in the Hand column and press Run to replay the season in your browser.</p>
+    <div class="card"><h2>About my model</h2><div class="txt">
+      <p>This is my MLS model exactly how it looked the morning of <b>Nov 19, 2026</b>, right before the playoffs started.</p>
+      <p>I rate every team from two things: betting market prices (85%) and expected goals (15%, a stat for how good a team's chances are). A rating of +0.50 means a team is about half a goal a game better than an average MLS team. Then I play out the rest of the season and the playoffs 200,000 times to get each team's odds.</p>
+      <p>Click any team to see more. Change a rating in the Hand column and hit Run to replay the season yourself.</p>
     </div></div>
     <div class="card"><h2>How it did</h2><div class="txt"><ul>
-      <li><b>Vancouver won MLS Cup</b>, beating New England 1–0 on Dec 18. The model had them as the West's favorite (37% to reach the final) and second overall to win it (19%).</li>
-      <li><b>Nashville, the model's favorite at 27%, lost in Round One</b> to Cincinnati, a wild card team.</li>
-      <li><b>The East was full of upsets.</b> New England, given 4% to reach the final, got there.</li>
+      <li><b>Vancouver won MLS Cup</b>, 1–0 over New England on Dec 18. I had them as the West favorite (37% to make the final) and 2nd overall to win it (19%).</li>
+      <li><b>Nashville was my favorite at 27%.</b> They lost in Round One to Cincinnati, a wild card team.</li>
+      <li><b>The East was full of upsets.</b> I gave New England 4% to make the final and they got there.</li>
     </ul></div></div>
   </div>
   <div class="card rt">
@@ -405,6 +410,17 @@ tr.sel-row>td{background:var(--fav)!important}
 </section>
 
 <section class="panel" role="tabpanel" id="tab-games" hidden>
+  <div class="about">
+    <div class="card"><h2>What you're looking at</h2><div class="txt">
+      <p>Every game of the week, starting with the Wild Card games and Round One. For each game I put the betting market's odds next to mine for a home win, a draw and an away win.</p>
+      <p>Use the arrows to flip through other weeks. Older weeks show the final score. Click any game for more detail.</p>
+    </div></div>
+    <div class="card"><h2>How to read it</h2><div class="txt"><ul>
+      <li><b>Market</b> is what the betting market said. It's the hardest benchmark in sports, so it's what I check my numbers against.</li>
+      <li><b>Ours</b> is my model's odds. It uses the market's line as one input, so the two usually land close.</li>
+      <li><b>Gap</b> is how far I'm off the market on the home win, in points. A big gap means my other inputs, like expected goals and injuries, see that game differently.</li>
+    </ul></div></div>
+  </div>
   <div class="card rt gm">
     <h2 title="every MLS game of the week: Pinnacle's devigged three-way beside our ratings' own price (No lines = before this round's Pinnacle lines; With lines = with them fed in), the gap on the home win in points, the score. Click a game for the gap v the line, the match-day factors and Pinnacle's open, mid and close">Games</h2>
     <div class="wk-nav"><button class="b" id="wk-prev" title="the week before">‹</button><span class="wk-title" id="wk-title"></span><button class="b" id="wk-next" title="the week after">›</button><span class="seg" id="gvSeg"></span></div>
@@ -414,6 +430,17 @@ tr.sel-row>td{background:var(--fav)!important}
 </section>
 
 <section class="panel" role="tabpanel" id="tab-bracket" hidden>
+  <div class="about">
+    <div class="card"><h2>What you're looking at</h2><div class="txt">
+      <p>The whole playoff bracket the way my model saw it on Nov 19. Each box is a series, with each team's chance to win it. Winners move on, all the way to MLS Cup on Dec 18.</p>
+      <p>Round One shows the real matchups, except the 2 wild card spots, which hadn't been played yet. Those and the later rounds show the matchup I thought was most likely.</p>
+    </div></div>
+    <div class="card"><h2>What actually happened</h2><div class="txt"><ul>
+      <li><b>Vancouver</b> beat RSL, San Jose and St. Louis, then won the final 1–0.</li>
+      <li><b>New England</b> beat Philadelphia, Columbus and Charlotte to make the final as a 4% shot.</li>
+      <li><b>All 4 of my East Round One favorites lost.</b> In the West, 3 of my 4 won.</li>
+    </ul></div></div>
+  </div>
   <div class="card rt brc">
     <h2 title="the playoffs from here to the Cup. Each card: the two clubs with the chance each advances and its fair price; then every game still to play, our fair for 90 minutes (3-way) and for winning the game or the tie (2-way: Round One goes straight to penalties, a coin; later rounds play extra time first). The Pinnacle row is its posted line, devigged; the run prices a lined game off Pinnacle. Ours / Pinnacle / Both picks which game prices show. Click a 2-way price to set that game's winner, or a club to send it through: every card re-prices, and the Table and Futures tabs show the move. A played game shows only in the series score">Bracket <small id="brSub"></small><span class="seg" id="brView" role="group" aria-label="prices"></span><span class="right"><button class="b" id="brRun" hidden>Run</button><span class="status" id="brStatus"></span> <button class="b" id="brClear" title="drop every pick">Clear</button></span></h2>
     <div class="brg" id="brRow"></div>
@@ -655,7 +682,7 @@ let wk0=weekStart(D.header.asof);
 // edge and match-day factors, no hand). Comparing them shows how much of our price the recent line is carrying.
 const GV={nl:{lbl:"No lines",tip:"our ratings before that round's Pinnacle lines: an upcoming game from today's ratings, a played game from the ratings on match morning (the default)"},
  lines:{lbl:"With lines",tip:"the same ratings with that round's Pinnacle lines fed in, as the live ratings carry them: close to Pinnacle by construction"}};
-let gv='nl';try{const v=localStorage.getItem('mls.gv');if(GV[v])gv=v}catch(e){} // 'stats' went 2026-10-23
+let gv='lines'; // 'stats' went 2026-10-23
 function marginFor(g,k){const v=k||gv;if(v==='nl')return g.g_model;const a=(g.alt||{})[v];return a?a.g:null}
 function modelFor(g){let mod=gv==='nl'?g.model:((g.alt||{})[gv]||{}).p||null;const H=byTeam[g.home],A=byTeam[g.away];
  if(preview&&gv!=='stats'&&!g.score&&mod&&marginFor(g)!=null){const d=(preview.ratings[g.home]-H.rating)-(preview.ratings[g.away]-A.rating);mod=hda(marginFor(g)+d,g.T!=null?g.T:D.engine.knobs.avg_total_goals)}
