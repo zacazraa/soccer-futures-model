@@ -366,7 +366,6 @@ tr.sel-row>td{background:var(--fav)!important}
 <header class="top"><div class="in">
   <nav class="tabs" role="tablist" id="tabs">
     <button class="tab" role="tab" data-tab="ratings" aria-selected="true">Table</button>
-    <button class="tab" role="tab" data-tab="futures" aria-selected="false">Futures<span class="tabdot" id="fuDot" hidden style="color:var(--up)"></span></button>
     <button class="tab" role="tab" data-tab="games" aria-selected="false">Games</button>
     <button class="tab" role="tab" data-tab="bracket" aria-selected="false">Bracket</button>
   </nav>
@@ -380,15 +379,6 @@ tr.sel-row>td{background:var(--fav)!important}
     <h2 title="both conferences: rating, 95% band, hand, expected points and every futures price from the morning run. Click a club for its drawer">Table <small id="rtSub"></small></h2>
     <div class="wk-nav"><select id="hand-week" class="sel" title="each week (Tuesday to Monday) keeps its own hand adjustments; a new week starts from the previous week's values until you save it"></select><button class="b" id="hand-run" title="20,000 seasons in the browser with the edited ratings; shows every change v the run">Run</button><button class="b primary" id="hand-save" title="saves this week's hand adjustments for the next run; say so in chat to rerun now">Save</button><button class="b" id="hand-deltas" title="show or hide the increase/decrease on every rating and market cell" aria-pressed="true">Deltas on</button><span class="seg" id="rtSort"></span><span class="colpick"><button class="b" id="rtColsBtn" aria-expanded="false" title="choose which columns to show (remembered in this browser)">Columns ▾</button><div class="colmenu" id="rtCols" hidden></div></span><span class="status" id="hand-status"></span></div>
     <div class="two"><div><table id="ratingEast"></table></div><div><table id="ratingWest"></table></div></div>
-  </div>
-</section>
-
-<section class="panel" role="tabpanel" id="tab-futures" hidden>
-  <div class="card rt fu">
-    <h2 title="every book's price for the market beside our fair (the morning run, 200k seasons). Box = best price. Edge = our probability minus the best price's break-even, in points; EV% = expected value at the best price. A book's header shows the age of its last pull; prices older than 6 hours are dimmed. Click a club for its drawer">Futures <small id="fuSub"></small></h2>
-    <div class="fu-bar"><span class="seg" id="fuMk" role="group" aria-label="market"></span></div>
-    <div class="scroll"><table id="fuTab"></table></div>
-    <div class="fu-foot" id="fuFoot"></div>
   </div>
 </section>
 
@@ -1271,7 +1261,7 @@ function renderFutures(){
  $('#fuSub').textContent=`${cols.length} book${cols.length===1?'':'s'}`+(E.run_stale?' · prices newer than the run':'');$('#fuSub').title=`${M_.label} · run ${(E.run_utc||'').slice(5,16).replace('T',' ')}Z`+((E.notes||[]).length?' · '+E.notes.join(' '):'');
  $('#fuFoot').hidden=true;
 }
-renderRatings();renderGames();renderMorning();renderBracket();renderFutures();
+renderRatings();renderGames();renderMorning();renderBracket();
 // No paragraph hovers anywhere: a hover longer than a short phrase is dropped, on every render; the "?" badge goes with it
 const TIP_MAX=60;let tipT=null;function stripTips(){document.querySelectorAll('[title]').forEach(el=>{if((el.getAttribute('title')||'').length>TIP_MAX)el.removeAttribute('title')})}
 stripTips();new MutationObserver(()=>{clearTimeout(tipT);tipT=setTimeout(stripTips,60)}).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['title']});
